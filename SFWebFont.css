@@ -2,7 +2,7 @@
 @font-face {
 	font-family:'SF Pro Icons';
 	font-style:normal;
-	src:url('https://www.apple.com/wss/fonts/SF-Pro-Icons/v3/sf-pro-icons_ultralight.woff');
+	src:url('sf-pro-icons_regular.woff') format('woff');
 	/* (C) 2019 Apple Inc. All rights reserved.
  */
 }
