@@ -1,0 +1,9147 @@
+.fabric-icon {
+  display: inline-block;
+  font-style: normal;
+  font-weight: normal;
+  line-height: 1;
+  speak: none;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@font-face {
+  font-family: "FabricMDL2Icons";
+  src: url("https://cdn.jsdelivr.net/gh/microsoft/fluentui@master/packages/font-icons-mdl2/fonts/fabric-icons-a13498cf.woff") format("woff");
+  font-style: normal;
+  font-weight: normal;
+}
+
+.icon-global-nav-button::before {
+  font-family: "FabricMDL2Icons";
+  content: "\E700";
+}
+
+.icon-chevron-down::before {
+  font-family: "FabricMDL2Icons";
+  content: "\E70D";
+}
+
+.icon-chevron-up::before {
+  font-family: "FabricMDL2Icons";
+  content: "\E70E";
+}
+
+.icon-edit::before {
+  font-family: "FabricMDL2Icons";
+  content: "\E70F";
+}
+
+.icon-add::before {
+  font-family: "FabricMDL2Icons";
+  content: "\E710";
+}
+
+.icon-cancel::before {
+  font-family: "FabricMDL2Icons";
+  content: "\E711";
+}
+
+.icon-more::before {
+  font-family: "FabricMDL2Icons";
+  content: "\E712";
+}
+
+.icon-settings::before {
+  font-family: "FabricMDL2Icons";
+  content: "\E713";
+}
+
+.icon-mail::before {
+  font-family: "FabricMDL2Icons";
+  content: "\E715";
+}
+
+.icon-filter::before {
+  font-family: "FabricMDL2Icons";
+  content: "\E71C";
+}
+
+.icon-search::before {
+  font-family: "FabricMDL2Icons";
+  content: "\E721";
+}
+
+.icon-share::before {
+  font-family: "FabricMDL2Icons";
+  content: "\E72D";
+}
+
+.icon-blocked-site::before {
+  font-family: "FabricMDL2Icons";
+  content: "\E72F";
+}
+
+.icon-favorite-star::before {
+  font-family: "FabricMDL2Icons";
+  content: "\E734";
+}
+
+.icon-favorite-star-fill::before {
+  font-family: "FabricMDL2Icons";
+  content: "\E735";
+}
+
+.icon-check-mark::before {
+  font-family: "FabricMDL2Icons";
+  content: "\E73E";
+}
+
+.icon-delete::before {
+  font-family: "FabricMDL2Icons";
+  content: "\E74D";
+}
+
+.icon-chevron-left::before {
+  font-family: "FabricMDL2Icons";
+  content: "\E76B";
+}
+
+.icon-chevron-right::before {
+  font-family: "FabricMDL2Icons";
+  content: "\E76C";
+}
+
+.icon-calendar::before {
+  font-family: "FabricMDL2Icons";
+  content: "\E787";
+}
+
+.icon-megaphone::before {
+  font-family: "FabricMDL2Icons";
+  content: "\E789";
+}
+
+.icon-undo::before {
+  font-family: "FabricMDL2Icons";
+  content: "\E7A7";
+}
+
+.icon-flag::before {
+  font-family: "FabricMDL2Icons";
+  content: "\E7C1";
+}
+
+.icon-page::before {
+  font-family: "FabricMDL2Icons";
+  content: "\E7C3";
+}
+
+.icon-pinned::before {
+  font-family: "FabricMDL2Icons";
+  content: "\E840";
+}
+
+.icon-view::before {
+  font-family: "FabricMDL2Icons";
+  content: "\E890";
+}
+
+.icon-clear::before {
+  font-family: "FabricMDL2Icons";
+  content: "\E894";
+}
+
+.icon-download::before {
+  font-family: "FabricMDL2Icons";
+  content: "\E896";
+}
+
+.icon-upload::before {
+  font-family: "FabricMDL2Icons";
+  content: "\E898";
+}
+
+.icon-folder::before {
+  font-family: "FabricMDL2Icons";
+  content: "\E8B7";
+}
+
+.icon-sort::before {
+  font-family: "FabricMDL2Icons";
+  content: "\E8CB";
+}
+
+.icon-align-right::before {
+  font-family: "FabricMDL2Icons";
+  content: "\E8E2";
+}
+
+.icon-align-left::before {
+  font-family: "FabricMDL2Icons";
+  content: "\E8E4";
+}
+
+.icon-tag::before {
+  font-family: "FabricMDL2Icons";
+  content: "\E8EC";
+}
+
+.icon-add-friend::before {
+  font-family: "FabricMDL2Icons";
+  content: "\E8FA";
+}
+
+.icon-info::before {
+  font-family: "FabricMDL2Icons";
+  content: "\E946";
+}
+
+.icon-sort-lines::before {
+  font-family: "FabricMDL2Icons";
+  content: "\E9D0";
+}
+
+.icon-list::before {
+  font-family: "FabricMDL2Icons";
+  content: "\EA37";
+}
+
+.icon-circle-ring::before {
+  font-family: "FabricMDL2Icons";
+  content: "\EA3A";
+}
+
+.icon-heart::before {
+  font-family: "FabricMDL2Icons";
+  content: "\EB51";
+}
+
+.icon-heart-fill::before {
+  font-family: "FabricMDL2Icons";
+  content: "\EB52";
+}
+
+.icon-tiles::before {
+  font-family: "FabricMDL2Icons";
+  content: "\ECA5";
+}
+
+.icon-embed::before {
+  font-family: "FabricMDL2Icons";
+  content: "\ECCE";
+}
+
+.icon-glimmer::before {
+  font-family: "FabricMDL2Icons";
+  content: "\ECF4";
+}
+
+.icon-ascending::before {
+  font-family: "FabricMDL2Icons";
+  content: "\EDC0";
+}
+
+.icon-descending::before {
+  font-family: "FabricMDL2Icons";
+  content: "\EDC1";
+}
+
+.icon-sort-up::before {
+  font-family: "FabricMDL2Icons";
+  content: "\EE68";
+}
+
+.icon-sort-down::before {
+  font-family: "FabricMDL2Icons";
+  content: "\EE69";
+}
+
+.icon-sync-to-pc::before {
+  font-family: "FabricMDL2Icons";
+  content: "\EE6E";
+}
+
+.icon-large-grid::before {
+  font-family: "FabricMDL2Icons";
+  content: "\EECB";
+}
+
+.icon-skype-check::before {
+  font-family: "FabricMDL2Icons";
+  content: "\EF80";
+}
+
+.icon-skype-clock::before {
+  font-family: "FabricMDL2Icons";
+  content: "\EF81";
+}
+
+.icon-skype-minus::before {
+  font-family: "FabricMDL2Icons";
+  content: "\EF82";
+}
+
+.icon-clear-filter::before {
+  font-family: "FabricMDL2Icons";
+  content: "\EF8F";
+}
+
+.icon-flow::before {
+  font-family: "FabricMDL2Icons";
+  content: "\EF90";
+}
+
+.icon-status-circle-checkmark::before {
+  font-family: "FabricMDL2Icons";
+  content: "\F13E";
+}
+
+.icon-more-vertical::before {
+  font-family: "FabricMDL2Icons";
+  content: "\F2BC";
+}
+
+@font-face {
+  font-family: "FabricMDL2Icons-0";
+  src: url("https://cdn.jsdelivr.net/gh/microsoft/fluentui@master/packages/font-icons-mdl2/fonts/fabric-icons-0-467ee27f.woff") format("woff");
+  font-style: normal;
+  font-weight: normal;
+}
+
+.icon-page-link::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E302";
+}
+
+.icon-comment-solid::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E30E";
+}
+
+.icon-change-entitlements::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E310";
+}
+
+.icon-installation::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E311";
+}
+
+.icon-web-app-builder-module::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E313";
+}
+
+.icon-web-app-builder-fragment::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E314";
+}
+
+.icon-web-app-builder-slot::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E315";
+}
+
+.icon-bullseye-target-edit::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E319";
+}
+
+.icon-web-app-builder-fragment-create::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E31B";
+}
+
+.icon-page-data::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E31C";
+}
+
+.icon-page-header-edit::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E31D";
+}
+
+.icon-product-list::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E31E";
+}
+
+.icon-unpublish-content::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E31F";
+}
+
+.icon-dependency-add::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E344";
+}
+
+.icon-dependency-remove::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E345";
+}
+
+.icon-entitlement-policy::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E346";
+}
+
+.icon-entitlement-redemption::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E347";
+}
+
+.icon-school-data-sync-logo::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E34C";
+}
+
+.icon-pin-solid12::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E352";
+}
+
+.icon-pin-solid-off12::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E353";
+}
+
+.icon-add-link::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E35E";
+}
+
+.icon-sharepoint-app-icon16::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E365";
+}
+
+.icon-dataflows-link::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E366";
+}
+
+.icon-time-picker::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E367";
+}
+
+.icon-user-warning::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E368";
+}
+
+.icon-compliance-audit::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E369";
+}
+
+.icon-internet-sharing::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E704";
+}
+
+.icon-brightness::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E706";
+}
+
+.icon-map-pin::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E707";
+}
+
+.icon-airplane::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E709";
+}
+
+.icon-tablet::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E70A";
+}
+
+.icon-quick-note::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E70B";
+}
+
+.icon-video::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E714";
+}
+
+.icon-people::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E716";
+}
+
+.icon-phone::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E717";
+}
+
+.icon-pin::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E718";
+}
+
+.icon-shop::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E719";
+}
+
+.icon-stop::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E71A";
+}
+
+.icon-link::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E71B";
+}
+
+.icon-all-apps::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E71D";
+}
+
+.icon-zoom::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E71E";
+}
+
+.icon-zoom-out::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E71F";
+}
+
+.icon-microphone::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E720";
+}
+
+.icon-camera::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E722";
+}
+
+.icon-attach::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E723";
+}
+
+.icon-send::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E724";
+}
+
+.icon-favorite-list::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E728";
+}
+
+.icon-page-solid::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E729";
+}
+
+.icon-forward::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E72A";
+}
+
+.icon-back::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E72B";
+}
+
+.icon-refresh::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E72C";
+}
+
+.icon-lock::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E72E";
+}
+
+.icon-report-hacked::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E730";
+}
+
+.icon-emi::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E731";
+}
+
+.icon-mini-link::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E732";
+}
+
+.icon-blocked::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E733";
+}
+
+.icon-reading-mode::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E736";
+}
+
+.icon-favicon::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E737";
+}
+
+.icon-remove::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E738";
+}
+
+.icon-checkbox::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E739";
+}
+
+.icon-checkbox-composite::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E73A";
+}
+
+.icon-checkbox-fill::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E73B";
+}
+
+.icon-checkbox-indeterminate::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E73C";
+}
+
+.icon-checkbox-composite-reversed::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E73D";
+}
+
+.icon-back-to-window::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E73F";
+}
+
+.icon-full-screen::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E740";
+}
+
+.icon-print::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E749";
+}
+
+.icon-up::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E74A";
+}
+
+.icon-down::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E74B";
+}
+
+.icon-oem::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E74C";
+}
+
+.icon-save::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E74E";
+}
+
+.icon-return-key::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E751";
+}
+
+.icon-cloud::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E753";
+}
+
+.icon-flashlight::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E754";
+}
+
+.icon-command-prompt::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E756";
+}
+
+.icon-sad::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E757";
+}
+
+.icon-real-estate::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E758";
+}
+
+.icon-sip-move::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E759";
+}
+
+.icon-erase-tool::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E75C";
+}
+
+.icon-gripper-tool::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E75E";
+}
+
+.icon-dialpad::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E75F";
+}
+
+.icon-page-left::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E760";
+}
+
+.icon-page-right::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E761";
+}
+
+.icon-multi-select::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E762";
+}
+
+.icon-keyboard-classic::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E765";
+}
+
+.icon-play::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E768";
+}
+
+.icon-pause::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E769";
+}
+
+.icon-inking-tool::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E76D";
+}
+
+.icon-emoji2::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E76E";
+}
+
+.icon-gripper-bar-horizontal::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E76F";
+}
+
+.icon-system::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E770";
+}
+
+.icon-personalize::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E771";
+}
+
+.icon-search-and-apps::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E773";
+}
+
+.icon-globe::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E774";
+}
+
+.icon-ease-of-access::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E776";
+}
+
+.icon-contact-info::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E779";
+}
+
+.icon-unpin::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E77A";
+}
+
+.icon-contact::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E77B";
+}
+
+.icon-memo::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E77C";
+}
+
+.icon-incoming-call::before {
+  font-family: "FabricMDL2Icons-0";
+  content: "\E77E";
+}
+
+@font-face {
+  font-family: "FabricMDL2Icons-1";
+  src: url("https://cdn.jsdelivr.net/gh/microsoft/fluentui@master/packages/font-icons-mdl2/fonts/fabric-icons-1-4d521695.woff") format("woff");
+  font-style: normal;
+  font-weight: normal;
+}
+
+.icon-paste::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E77F";
+}
+
+.icon-windows-logo::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E782";
+}
+
+.icon-error::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E783";
+}
+
+.icon-gripper-bar-vertical::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E784";
+}
+
+.icon-unlock::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E785";
+}
+
+.icon-slideshow::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E786";
+}
+
+.icon-trim::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E78A";
+}
+
+.icon-auto-enhance-on::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E78D";
+}
+
+.icon-auto-enhance-off::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E78E";
+}
+
+.icon-color::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E790";
+}
+
+.icon-save-as::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E792";
+}
+
+.icon-light::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E793";
+}
+
+.icon-filters::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E795";
+}
+
+.icon-aspect-ratio::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E799";
+}
+
+.icon-contrast::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E7A1";
+}
+
+.icon-redo::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E7A6";
+}
+
+.icon-crop::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E7A8";
+}
+
+.icon-photo-collection::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E7AA";
+}
+
+.icon-album::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E7AB";
+}
+
+.icon-rotate::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E7AD";
+}
+
+.icon-pano-indicator::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E7B0";
+}
+
+.icon-translate::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E7B2";
+}
+
+.icon-red-eye::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E7B3";
+}
+
+.icon-view-original::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E7B4";
+}
+
+.icon-thumbnail-view::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E7B6";
+}
+
+.icon-package::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E7B8";
+}
+
+.icon-telemarketer::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E7B9";
+}
+
+.icon-warning::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E7BA";
+}
+
+.icon-financial::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E7BB";
+}
+
+.icon-education::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E7BE";
+}
+
+.icon-shopping-cart::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E7BF";
+}
+
+.icon-train::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E7C0";
+}
+
+.icon-move::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E7C2";
+}
+
+.icon-touch-pointer::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E7C9";
+}
+
+.icon-merge::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E7D5";
+}
+
+.icon-turn-right::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E7DB";
+}
+
+.icon-ferry::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E7E3";
+}
+
+.icon-highlight::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E7E6";
+}
+
+.icon-power-button::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E7E8";
+}
+
+.icon-tab::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E7E9";
+}
+
+.icon-admin::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E7EF";
+}
+
+.icon-tv-monitor::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E7F4";
+}
+
+.icon-speakers::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E7F5";
+}
+
+.icon-game::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E7FC";
+}
+
+.icon-horizontal-tab-key::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E7FD";
+}
+
+.icon-unstack-selected::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E7FE";
+}
+
+.icon-stack-indicator::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E7FF";
+}
+
+.icon-nav2-d-map-view::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E800";
+}
+
+.icon-streetside-split-minimize::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E802";
+}
+
+.icon-car::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E804";
+}
+
+.icon-bus::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E806";
+}
+
+.icon-eat-drink::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E807";
+}
+
+.icon-see-do::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E808";
+}
+
+.icon-location-circle::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E80E";
+}
+
+.icon-home::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E80F";
+}
+
+.icon-switcher-start-end::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E810";
+}
+
+.icon-parking-location::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E811";
+}
+
+.icon-incident-triangle::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E814";
+}
+
+.icon-touch::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E815";
+}
+
+.icon-map-directions::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E816";
+}
+
+.icon-caret-hollow::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E817";
+}
+
+.icon-caret-solid::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E818";
+}
+
+.icon-history::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E81C";
+}
+
+.icon-location::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E81D";
+}
+
+.icon-map-layers::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E81E";
+}
+
+.icon-search-nearby::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E820";
+}
+
+.icon-work::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E821";
+}
+
+.icon-recent::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E823";
+}
+
+.icon-hotel::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E824";
+}
+
+.icon-bank::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E825";
+}
+
+.icon-location-dot::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E827";
+}
+
+.icon-dictionary::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E82D";
+}
+
+.icon-chrome-back::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E830";
+}
+
+.icon-folder-open::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E838";
+}
+
+.icon-pinned-fill::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E842";
+}
+
+.icon-rev-toggle-key::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E845";
+}
+
+.icon-usb::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E88E";
+}
+
+.icon-previous::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E892";
+}
+
+.icon-next::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E893";
+}
+
+.icon-sync::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E895";
+}
+
+.icon-help::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E897";
+}
+
+.icon-emoji::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E899";
+}
+
+.icon-mail-forward::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E89C";
+}
+
+.icon-close-pane::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E89F";
+}
+
+.icon-open-pane::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E8A0";
+}
+
+.icon-preview-link::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E8A1";
+}
+
+.icon-zoom-in::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E8A3";
+}
+
+.icon-bookmarks::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E8A4";
+}
+
+.icon-document::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E8A5";
+}
+
+.icon-protected-document::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E8A6";
+}
+
+.icon-open-in-new-window::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E8A7";
+}
+
+.icon-mail-fill::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E8A8";
+}
+
+.icon-view-all::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E8A9";
+}
+
+.icon-switch::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E8AB";
+}
+
+.icon-rename::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E8AC";
+}
+
+.icon-go::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E8AD";
+}
+
+.icon-remote::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E8AF";
+}
+
+.icon-select-all::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E8B3";
+}
+
+.icon-orientation::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E8B4";
+}
+
+.icon-import::before {
+  font-family: "FabricMDL2Icons-1";
+  content: "\E8B5";
+}
+
+@font-face {
+  font-family: "FabricMDL2Icons-2";
+  src: url("https://cdn.jsdelivr.net/gh/microsoft/fluentui@master/packages/font-icons-mdl2/fonts/fabric-icons-2-63c99abf.woff") format("woff");
+  font-style: normal;
+  font-weight: normal;
+}
+
+.icon-picture::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E8B9";
+}
+
+.icon-chrome-close::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E8BB";
+}
+
+.icon-show-results::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E8BC";
+}
+
+.icon-message::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E8BD";
+}
+
+.icon-calendar-day::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E8BF";
+}
+
+.icon-calendar-week::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E8C0";
+}
+
+.icon-mail-reply-all::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E8C2";
+}
+
+.icon-read::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E8C3";
+}
+
+.icon-cut::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E8C6";
+}
+
+.icon-payment-card::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E8C7";
+}
+
+.icon-copy::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E8C8";
+}
+
+.icon-important::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E8C9";
+}
+
+.icon-mail-reply::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E8CA";
+}
+
+.icon-goto-today::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E8D1";
+}
+
+.icon-font::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E8D2";
+}
+
+.icon-font-color::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E8D3";
+}
+
+.icon-folder-fill::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E8D5";
+}
+
+.icon-permissions::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E8D7";
+}
+
+.icon-disable-updates::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E8D8";
+}
+
+.icon-unfavorite::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E8D9";
+}
+
+.icon-italic::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E8DB";
+}
+
+.icon-underline::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E8DC";
+}
+
+.icon-bold::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E8DD";
+}
+
+.icon-move-to-folder::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E8DE";
+}
+
+.icon-dislike::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E8E0";
+}
+
+.icon-like::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E8E1";
+}
+
+.icon-align-center::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E8E3";
+}
+
+.icon-open-file::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E8E5";
+}
+
+.icon-clear-selection::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E8E6";
+}
+
+.icon-font-decrease::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E8E7";
+}
+
+.icon-font-increase::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E8E8";
+}
+
+.icon-font-size::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E8E9";
+}
+
+.icon-cell-phone::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E8EA";
+}
+
+.icon-repeat-one::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E8ED";
+}
+
+.icon-repeat-all::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E8EE";
+}
+
+.icon-calculator::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E8EF";
+}
+
+.icon-library::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E8F1";
+}
+
+.icon-post-update::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E8F3";
+}
+
+.icon-new-folder::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E8F4";
+}
+
+.icon-calendar-reply::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E8F5";
+}
+
+.icon-unsync-folder::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E8F6";
+}
+
+.icon-sync-folder::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E8F7";
+}
+
+.icon-block-contact::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E8F8";
+}
+
+.icon-accept::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E8FB";
+}
+
+.icon-bulleted-list::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E8FD";
+}
+
+.icon-preview::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E8FF";
+}
+
+.icon-news::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E900";
+}
+
+.icon-chat::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E901";
+}
+
+.icon-group::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E902";
+}
+
+.icon-world::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E909";
+}
+
+.icon-comment::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E90A";
+}
+
+.icon-dock-left::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E90C";
+}
+
+.icon-dock-right::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E90D";
+}
+
+.icon-repair::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E90F";
+}
+
+.icon-accounts::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E910";
+}
+
+.icon-street::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E913";
+}
+
+.icon-radio-bullet::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E915";
+}
+
+.icon-stopwatch::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E916";
+}
+
+.icon-clock::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E917";
+}
+
+.icon-world-clock::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E918";
+}
+
+.icon-alarm-clock::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E919";
+}
+
+.icon-photo::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E91B";
+}
+
+.icon-action-center::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E91C";
+}
+
+.icon-hospital::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E91D";
+}
+
+.icon-timer::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E91E";
+}
+
+.icon-full-circle-mask::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E91F";
+}
+
+.icon-location-fill::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E920";
+}
+
+.icon-chrome-minimize::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E921";
+}
+
+.icon-chrome-restore::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E923";
+}
+
+.icon-annotation::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E924";
+}
+
+.icon-fingerprint::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E928";
+}
+
+.icon-handwriting::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E929";
+}
+
+.icon-chrome-full-screen::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E92D";
+}
+
+.icon-completed::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E930";
+}
+
+.icon-label::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E932";
+}
+
+.icon-flick-down::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E935";
+}
+
+.icon-flick-up::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E936";
+}
+
+.icon-flick-left::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E937";
+}
+
+.icon-flick-right::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E938";
+}
+
+.icon-mini-expand::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E93A";
+}
+
+.icon-mini-contract::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E93B";
+}
+
+.icon-streaming::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E93E";
+}
+
+.icon-music-in-collection::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E940";
+}
+
+.icon-one-drive-logo::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E941";
+}
+
+.icon-compass-nw::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E942";
+}
+
+.icon-code::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E943";
+}
+
+.icon-lightning-bolt::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E945";
+}
+
+.icon-calculator-multiply::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E947";
+}
+
+.icon-calculator-addition::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E948";
+}
+
+.icon-calculator-subtract::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E949";
+}
+
+.icon-calculator-percentage::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E94C";
+}
+
+.icon-calculator-equal-to::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E94E";
+}
+
+.icon-printfax-printer-file::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E956";
+}
+
+.icon-storage-optical::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E958";
+}
+
+.icon-communications::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E95A";
+}
+
+.icon-headset::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E95B";
+}
+
+.icon-health::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E95E";
+}
+
+.icon-webcam2::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E960";
+}
+
+.icon-front-camera::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E96B";
+}
+
+.icon-chevron-up-small::before {
+  font-family: "FabricMDL2Icons-2";
+  content: "\E96D";
+}
+
+@font-face {
+  font-family: "FabricMDL2Icons-3";
+  src: url("https://cdn.jsdelivr.net/gh/microsoft/fluentui@master/packages/font-icons-mdl2/fonts/fabric-icons-3-089e217a.woff") format("woff");
+  font-style: normal;
+  font-weight: normal;
+}
+
+.icon-chevron-down-small::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\E96E";
+}
+
+.icon-chevron-left-small::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\E96F";
+}
+
+.icon-chevron-right-small::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\E970";
+}
+
+.icon-chevron-up-med::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\E971";
+}
+
+.icon-chevron-down-med::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\E972";
+}
+
+.icon-chevron-left-med::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\E973";
+}
+
+.icon-chevron-right-med::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\E974";
+}
+
+.icon-devices2::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\E975";
+}
+
+.icon-pc1::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\E977";
+}
+
+.icon-presence-chicklet-video::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\E979";
+}
+
+.icon-reply::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\E97A";
+}
+
+.icon-half-alpha::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\E97E";
+}
+
+.icon-construction-cone::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\E98F";
+}
+
+.icon-double-chevron-left-med::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\E991";
+}
+
+.icon-volume0::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\E992";
+}
+
+.icon-volume1::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\E993";
+}
+
+.icon-volume2::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\E994";
+}
+
+.icon-volume3::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\E995";
+}
+
+.icon-chart::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\E999";
+}
+
+.icon-robot::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\E99A";
+}
+
+.icon-manufacturing::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\E99C";
+}
+
+.icon-lock-solid::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\E9A2";
+}
+
+.icon-fit-page::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\E9A6";
+}
+
+.icon-fit-width::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\E9A7";
+}
+
+.icon-bidi-ltr::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\E9AA";
+}
+
+.icon-bidi-rtl::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\E9AB";
+}
+
+.icon-right-double-quote::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\E9B1";
+}
+
+.icon-sunny::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\E9BD";
+}
+
+.icon-cloud-weather::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\E9BE";
+}
+
+.icon-cloudy::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\E9BF";
+}
+
+.icon-partly-cloudy-day::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\E9C0";
+}
+
+.icon-partly-cloudy-night::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\E9C1";
+}
+
+.icon-clear-night::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\E9C2";
+}
+
+.icon-rain-showers-day::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\E9C3";
+}
+
+.icon-rain::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\E9C4";
+}
+
+.icon-thunderstorms::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\E9C6";
+}
+
+.icon-rain-snow::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\E9C7";
+}
+
+.icon-snow::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\E9C8";
+}
+
+.icon-blowing-snow::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\E9C9";
+}
+
+.icon-frigid::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\E9CA";
+}
+
+.icon-fog::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\E9CB";
+}
+
+.icon-squalls::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\E9CC";
+}
+
+.icon-duststorm::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\E9CD";
+}
+
+.icon-unknown::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\E9CE";
+}
+
+.icon-precipitation::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\E9CF";
+}
+
+.icon-ribbon::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\E9D1";
+}
+
+.icon-area-chart::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\E9D2";
+}
+
+.icon-assign::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\E9D3";
+}
+
+.icon-flow-chart::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\E9D4";
+}
+
+.icon-check-list::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\E9D5";
+}
+
+.icon-diagnostic::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\E9D9";
+}
+
+.icon-generate::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\E9DA";
+}
+
+.icon-line-chart::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\E9E6";
+}
+
+.icon-equalizer::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\E9E9";
+}
+
+.icon-bar-chart-horizontal::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\E9EB";
+}
+
+.icon-bar-chart-vertical::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\E9EC";
+}
+
+.icon-freezing::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\E9EF";
+}
+
+.icon-funnel-chart::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\E9F1";
+}
+
+.icon-processing::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\E9F5";
+}
+
+.icon-quantity::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\E9F8";
+}
+
+.icon-report-document::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\E9F9";
+}
+
+.icon-stack-column-chart::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\E9FC";
+}
+
+.icon-snow-shower-day::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\E9FD";
+}
+
+.icon-hail-day::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\EA00";
+}
+
+.icon-work-flow::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\EA01";
+}
+
+.icon-hour-glass::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\EA03";
+}
+
+.icon-store-logo-med20::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\EA04";
+}
+
+.icon-time-sheet::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\EA05";
+}
+
+.icon-triangle-solid::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\EA08";
+}
+
+.icon-upgrade-analysis::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\EA0B";
+}
+
+.icon-video-solid::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\EA0C";
+}
+
+.icon-rain-showers-night::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\EA0F";
+}
+
+.icon-snow-shower-night::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\EA11";
+}
+
+.icon-teamwork::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\EA12";
+}
+
+.icon-hail-night::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\EA13";
+}
+
+.icon-people-add::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\EA15";
+}
+
+.icon-glasses::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\EA16";
+}
+
+.icon-date-time2::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\EA17";
+}
+
+.icon-shield::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\EA18";
+}
+
+.icon-header1::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\EA19";
+}
+
+.icon-page-add::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\EA1A";
+}
+
+.icon-numbered-list::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\EA1C";
+}
+
+.icon-power-bi-logo::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\EA1E";
+}
+
+.icon-info2::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\EA1F";
+}
+
+.icon-music-in-collection-fill::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\EA36";
+}
+
+.icon-asterisk::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\EA38";
+}
+
+.icon-error-badge::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\EA39";
+}
+
+.icon-circle-fill::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\EA3B";
+}
+
+.icon-record2::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\EA3F";
+}
+
+.icon-all-apps-mirrored::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\EA40";
+}
+
+.icon-bookmarks-mirrored::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\EA41";
+}
+
+.icon-bulleted-list-mirrored::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\EA42";
+}
+
+.icon-caret-hollow-mirrored::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\EA45";
+}
+
+.icon-caret-solid-mirrored::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\EA46";
+}
+
+.icon-chrome-back-mirrored::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\EA47";
+}
+
+.icon-clear-selection-mirrored::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\EA48";
+}
+
+.icon-close-pane-mirrored::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\EA49";
+}
+
+.icon-dock-left-mirrored::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\EA4C";
+}
+
+.icon-double-chevron-left-med-mirrored::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\EA4D";
+}
+
+.icon-go-mirrored::before {
+  font-family: "FabricMDL2Icons-3";
+  content: "\EA4F";
+}
+
+@font-face {
+  font-family: "FabricMDL2Icons-4";
+  src: url("https://cdn.jsdelivr.net/gh/microsoft/fluentui@master/packages/font-icons-mdl2/fonts/fabric-icons-4-a656cc0a.woff") format("woff");
+  font-style: normal;
+  font-weight: normal;
+}
+
+.icon-help-mirrored::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EA51";
+}
+
+.icon-import-mirrored::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EA52";
+}
+
+.icon-import-all-mirrored::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EA53";
+}
+
+.icon-list-mirrored::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EA55";
+}
+
+.icon-mail-forward-mirrored::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EA56";
+}
+
+.icon-mail-reply-mirrored::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EA57";
+}
+
+.icon-mail-reply-all-mirrored::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EA58";
+}
+
+.icon-mini-contract-mirrored::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EA59";
+}
+
+.icon-mini-expand-mirrored::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EA5A";
+}
+
+.icon-open-pane-mirrored::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EA5B";
+}
+
+.icon-parking-location-mirrored::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EA5E";
+}
+
+.icon-send-mirrored::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EA63";
+}
+
+.icon-show-results-mirrored::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EA65";
+}
+
+.icon-thumbnail-view-mirrored::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EA67";
+}
+
+.icon-media::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EA69";
+}
+
+.icon-devices3::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EA6C";
+}
+
+.icon-focus::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EA6F";
+}
+
+.icon-video-light-off::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EA74";
+}
+
+.icon-lightbulb::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EA80";
+}
+
+.icon-status-triangle::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EA82";
+}
+
+.icon-volume-disabled::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EA85";
+}
+
+.icon-puzzle::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EA86";
+}
+
+.icon-emoji-neutral::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EA87";
+}
+
+.icon-emoji-disappointed::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EA88";
+}
+
+.icon-home-solid::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EA8A";
+}
+
+.icon-ringer::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EA8F";
+}
+
+.icon-pdf::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EA90";
+}
+
+.icon-heart-broken::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EA92";
+}
+
+.icon-store-logo16::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EA96";
+}
+
+.icon-multi-select-mirrored::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EA98";
+}
+
+.icon-broom::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EA99";
+}
+
+.icon-add-to-shopping-list::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EA9A";
+}
+
+.icon-cocktails::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EA9D";
+}
+
+.icon-wines::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EABF";
+}
+
+.icon-articles::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EAC1";
+}
+
+.icon-cycling::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EAC7";
+}
+
+.icon-diet-plan-notebook::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EAC8";
+}
+
+.icon-pill::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EACB";
+}
+
+.icon-exercise-tracker::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EACC";
+}
+
+.icon-hands-free::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EAD0";
+}
+
+.icon-medical::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EAD4";
+}
+
+.icon-running::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EADA";
+}
+
+.icon-weights::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EADB";
+}
+
+.icon-trackers::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EADF";
+}
+
+.icon-add-notes::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EAE3";
+}
+
+.icon-all-currency::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EAE4";
+}
+
+.icon-bar-chart4::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EAE7";
+}
+
+.icon-circle-plus::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EAEE";
+}
+
+.icon-coffee::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EAEF";
+}
+
+.icon-cotton::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EAF3";
+}
+
+.icon-market::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EAFC";
+}
+
+.icon-money::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EAFD";
+}
+
+.icon-pie-double::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EB04";
+}
+
+.icon-pie-single::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EB05";
+}
+
+.icon-remove-filter::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EB08";
+}
+
+.icon-savings::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EB0B";
+}
+
+.icon-sell::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EB0C";
+}
+
+.icon-stock-down::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EB0F";
+}
+
+.icon-stock-up::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EB11";
+}
+
+.icon-lamp::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EB19";
+}
+
+.icon-source::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EB1B";
+}
+
+.icon-msn-videos::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EB1C";
+}
+
+.icon-cricket::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EB1E";
+}
+
+.icon-golf::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EB1F";
+}
+
+.icon-baseball::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EB20";
+}
+
+.icon-soccer::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EB21";
+}
+
+.icon-more-sports::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EB22";
+}
+
+.icon-auto-racing::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EB24";
+}
+
+.icon-college-hoops::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EB25";
+}
+
+.icon-college-football::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EB26";
+}
+
+.icon-pro-football::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EB27";
+}
+
+.icon-pro-hockey::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EB28";
+}
+
+.icon-rugby::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EB2D";
+}
+
+.icon-substitutions-in::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EB31";
+}
+
+.icon-tennis::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EB33";
+}
+
+.icon-arrivals::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EB34";
+}
+
+.icon-design::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EB3C";
+}
+
+.icon-website::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EB41";
+}
+
+.icon-drop::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EB42";
+}
+
+.icon-historical-weather::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EB43";
+}
+
+.icon-ski-resorts::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EB45";
+}
+
+.icon-snowflake::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EB46";
+}
+
+.icon-bus-solid::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EB47";
+}
+
+.icon-ferry-solid::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EB48";
+}
+
+.icon-airplane-solid::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EB4C";
+}
+
+.icon-train-solid::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EB4D";
+}
+
+.icon-ticket::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EB54";
+}
+
+.icon-wifi-warning4::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EB63";
+}
+
+.icon-devices4::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EB66";
+}
+
+.icon-azure-logo::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EB6A";
+}
+
+.icon-bing-logo::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EB6B";
+}
+
+.icon-msn-logo::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EB6C";
+}
+
+.icon-outlook-logo-inverse::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EB6D";
+}
+
+.icon-office-logo::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EB6E";
+}
+
+.icon-skype-logo::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EB6F";
+}
+
+.icon-door::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EB75";
+}
+
+.icon-edit-mirrored::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EB7E";
+}
+
+.icon-gift-card::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EB8E";
+}
+
+.icon-double-bookmark::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EB8F";
+}
+
+.icon-status-error-full::before {
+  font-family: "FabricMDL2Icons-4";
+  content: "\EB90";
+}
+
+@font-face {
+  font-family: "FabricMDL2Icons-5";
+  src: url("https://cdn.jsdelivr.net/gh/microsoft/fluentui@master/packages/font-icons-mdl2/fonts/fabric-icons-5-f95ba260.woff") format("woff");
+  font-style: normal;
+  font-weight: normal;
+}
+
+.icon-certificate::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\EB95";
+}
+
+.icon-fast-forward::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\EB9D";
+}
+
+.icon-rewind::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\EB9E";
+}
+
+.icon-photo2::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\EB9F";
+}
+
+.icon-open-source::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\EBC2";
+}
+
+.icon-movers::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\EBCD";
+}
+
+.icon-cloud-download::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\EBD3";
+}
+
+.icon-family::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\EBDA";
+}
+
+.icon-wind-direction::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\EBE6";
+}
+
+.icon-bug::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\EBE8";
+}
+
+.icon-site-scan::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\EBEC";
+}
+
+.icon-browser-screen-shot::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\EBED";
+}
+
+.icon-f12-dev-tools::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\EBEE";
+}
+
+.icon-css::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\EBEF";
+}
+
+.icon-js::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\EBF0";
+}
+
+.icon-delivery-truck::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\EBF4";
+}
+
+.icon-reminder-person::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\EBF7";
+}
+
+.icon-reminder-group::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\EBF8";
+}
+
+.icon-reminder-time::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\EBF9";
+}
+
+.icon-tablet-mode::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\EBFC";
+}
+
+.icon-umbrella::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\EC04";
+}
+
+.icon-network-tower::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\EC05";
+}
+
+.icon-city-next::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\EC06";
+}
+
+.icon-city-next2::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\EC07";
+}
+
+.icon-section::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\EC0C";
+}
+
+.icon-one-note-logo-inverse::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\EC0D";
+}
+
+.icon-toggle-filled::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\EC11";
+}
+
+.icon-toggle-border::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\EC12";
+}
+
+.icon-slider-thumb::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\EC13";
+}
+
+.icon-toggle-thumb::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\EC14";
+}
+
+.icon-documentation::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\EC17";
+}
+
+.icon-badge::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\EC1B";
+}
+
+.icon-giftbox::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\EC1F";
+}
+
+.icon-visual-studio-logo::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\EC22";
+}
+
+.icon-home-group::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\EC26";
+}
+
+.icon-excel-logo-inverse::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\EC28";
+}
+
+.icon-word-logo-inverse::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\EC29";
+}
+
+.icon-power-point-logo-inverse::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\EC2A";
+}
+
+.icon-cafe::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\EC32";
+}
+
+.icon-speed-high::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\EC4A";
+}
+
+.icon-commitments::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\EC4D";
+}
+
+.icon-this-pc::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\EC4E";
+}
+
+.icon-music-note::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\EC4F";
+}
+
+.icon-mic-off::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\EC54";
+}
+
+.icon-playback-rate1x::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\EC57";
+}
+
+.icon-edge-logo::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\EC60";
+}
+
+.icon-completed-solid::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\EC61";
+}
+
+.icon-album-remove::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\EC62";
+}
+
+.icon-message-fill::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\EC70";
+}
+
+.icon-tablet-selected::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\EC74";
+}
+
+.icon-mobile-selected::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\EC75";
+}
+
+.icon-laptop-selected::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\EC76";
+}
+
+.icon-tv-monitor-selected::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\EC77";
+}
+
+.icon-developer-tools::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\EC7A";
+}
+
+.icon-shapes::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\EC7C";
+}
+
+.icon-insert-text-box::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\EC7D";
+}
+
+.icon-lower-brightness::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\EC8A";
+}
+
+.icon-web-components::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\EC8B";
+}
+
+.icon-offline-storage::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\EC8C";
+}
+
+.icon-dom::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\EC8D";
+}
+
+.icon-cloud-upload::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\EC8E";
+}
+
+.icon-scroll-up-down::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\EC8F";
+}
+
+.icon-date-time::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\EC92";
+}
+
+.icon-event::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\ECA3";
+}
+
+.icon-cake::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\ECA4";
+}
+
+.icon-org::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\ECA6";
+}
+
+.icon-party-leader::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\ECA7";
+}
+
+.icon-drm::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\ECA8";
+}
+
+.icon-cloud-add::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\ECA9";
+}
+
+.icon-app-icon-default::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\ECAA";
+}
+
+.icon-photo2-add::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\ECAB";
+}
+
+.icon-photo2-remove::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\ECAC";
+}
+
+.icon-calories::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\ECAD";
+}
+
+.icon-poi::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\ECAF";
+}
+
+.icon-add-to::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\ECC8";
+}
+
+.icon-radio-btn-off::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\ECCA";
+}
+
+.icon-radio-btn-on::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\ECCB";
+}
+
+.icon-explore-content::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\ECCD";
+}
+
+.icon-product::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\ECDC";
+}
+
+.icon-progress-loop-inner::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\ECDE";
+}
+
+.icon-progress-loop-outer::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\ECDF";
+}
+
+.icon-blocked2::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\ECE4";
+}
+
+.icon-fang-body::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\ECEB";
+}
+
+.icon-toolbox::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\ECED";
+}
+
+.icon-page-header::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\ECEE";
+}
+
+.icon-chat-invite-friend::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\ECFE";
+}
+
+.icon-brush::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\ECFF";
+}
+
+.icon-shirt::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\ED00";
+}
+
+.icon-crown::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\ED01";
+}
+
+.icon-diamond::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\ED02";
+}
+
+.icon-scale-up::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\ED09";
+}
+
+.icon-qr-code::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\ED14";
+}
+
+.icon-feedback::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\ED15";
+}
+
+.icon-sharepoint-logo-inverse::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\ED18";
+}
+
+.icon-yammer-logo::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\ED19";
+}
+
+.icon-hide::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\ED1A";
+}
+
+.icon-uneditable::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\ED1D";
+}
+
+.icon-return-to-session::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\ED24";
+}
+
+.icon-open-folder-horizontal::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\ED25";
+}
+
+.icon-calendar-mirrored::before {
+  font-family: "FabricMDL2Icons-5";
+  content: "\ED28";
+}
+
+@font-face {
+  font-family: "FabricMDL2Icons-6";
+  src: url("https://cdn.jsdelivr.net/gh/microsoft/fluentui@master/packages/font-icons-mdl2/fonts/fabric-icons-6-ef6fd590.woff") format("woff");
+  font-style: normal;
+  font-weight: normal;
+}
+
+.icon-sway-logo-inverse::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\ED29";
+}
+
+.icon-out-of-office::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\ED34";
+}
+
+.icon-trophy::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\ED3F";
+}
+
+.icon-reopen-pages::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\ED50";
+}
+
+.icon-emoji-tab-symbols::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\ED58";
+}
+
+.icon-aad-logo::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\ED68";
+}
+
+.icon-access-logo::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\ED69";
+}
+
+.icon-admin-a-logo-inverse32::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\ED6A";
+}
+
+.icon-admin-c-logo-inverse32::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\ED6B";
+}
+
+.icon-admin-d-logo-inverse32::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\ED6C";
+}
+
+.icon-admin-e-logo-inverse32::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\ED6D";
+}
+
+.icon-admin-l-logo-inverse32::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\ED6E";
+}
+
+.icon-admin-m-logo-inverse32::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\ED6F";
+}
+
+.icon-admin-o-logo-inverse32::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\ED70";
+}
+
+.icon-admin-p-logo-inverse32::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\ED71";
+}
+
+.icon-admin-s-logo-inverse32::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\ED72";
+}
+
+.icon-admin-y-logo-inverse32::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\ED73";
+}
+
+.icon-delve-logo-inverse::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\ED76";
+}
+
+.icon-exchange-logo-inverse::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\ED78";
+}
+
+.icon-lync-logo::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\ED79";
+}
+
+.icon-office-video-logo-inverse::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\ED7A";
+}
+
+.icon-social-listening-logo::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\ED7C";
+}
+
+.icon-visio-logo-inverse::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\ED7D";
+}
+
+.icon-balloons::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\ED7E";
+}
+
+.icon-cat::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\ED7F";
+}
+
+.icon-mail-alert::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\ED80";
+}
+
+.icon-mail-check::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\ED81";
+}
+
+.icon-mail-low-importance::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\ED82";
+}
+
+.icon-mail-pause::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\ED83";
+}
+
+.icon-mail-repeat::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\ED84";
+}
+
+.icon-security-group::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\ED85";
+}
+
+.icon-table::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\ED86";
+}
+
+.icon-voicemail-forward::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\ED87";
+}
+
+.icon-voicemail-reply::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\ED88";
+}
+
+.icon-waffle::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\ED89";
+}
+
+.icon-remove-event::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\ED8A";
+}
+
+.icon-event-info::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\ED8B";
+}
+
+.icon-forward-event::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\ED8C";
+}
+
+.icon-wipe-phone::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\ED8D";
+}
+
+.icon-add-online-meeting::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\ED8E";
+}
+
+.icon-join-online-meeting::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\ED8F";
+}
+
+.icon-remove-link::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\ED90";
+}
+
+.icon-people-block::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\ED91";
+}
+
+.icon-people-repeat::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\ED92";
+}
+
+.icon-people-alert::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\ED93";
+}
+
+.icon-people-pause::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\ED94";
+}
+
+.icon-transfer-call::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\ED95";
+}
+
+.icon-add-phone::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\ED96";
+}
+
+.icon-unknown-call::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\ED97";
+}
+
+.icon-note-reply::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\ED98";
+}
+
+.icon-note-forward::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\ED99";
+}
+
+.icon-note-pinned::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\ED9A";
+}
+
+.icon-remove-occurrence::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\ED9B";
+}
+
+.icon-timeline::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\ED9C";
+}
+
+.icon-edit-note::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\ED9D";
+}
+
+.icon-circle-half-full::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\ED9E";
+}
+
+.icon-room::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\ED9F";
+}
+
+.icon-unsubscribe::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\EDA0";
+}
+
+.icon-subscribe::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\EDA1";
+}
+
+.icon-hard-drive::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\EDA2";
+}
+
+.icon-recurring-task::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\EDB2";
+}
+
+.icon-task-manager::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\EDB7";
+}
+
+.icon-task-manager-mirrored::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\EDB8";
+}
+
+.icon-combine::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\EDBB";
+}
+
+.icon-split::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\EDBC";
+}
+
+.icon-double-chevron-up::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\EDBD";
+}
+
+.icon-double-chevron-left::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\EDBE";
+}
+
+.icon-double-chevron-right::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\EDBF";
+}
+
+.icon-text-box::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\EDC2";
+}
+
+.icon-text-field::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\EDC3";
+}
+
+.icon-number-field::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\EDC4";
+}
+
+.icon-dropdown::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\EDC5";
+}
+
+.icon-pen-workspace::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\EDC6";
+}
+
+.icon-bookings-logo::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\EDC7";
+}
+
+.icon-class-notebook-logo-inverse::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\EDC8";
+}
+
+.icon-delve-analytics-logo::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\EDCA";
+}
+
+.icon-docs-logo-inverse::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\EDCB";
+}
+
+.icon-dynamics365-logo::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\EDCC";
+}
+
+.icon-dynamic-smb-logo::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\EDCD";
+}
+
+.icon-office-assistant-logo::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\EDCE";
+}
+
+.icon-office-store-logo::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\EDCF";
+}
+
+.icon-one-note-edu-logo-inverse::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\EDD0";
+}
+
+.icon-planner-logo::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\EDD1";
+}
+
+.icon-power-apps::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\EDD2";
+}
+
+.icon-suitcase::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\EDD3";
+}
+
+.icon-project-logo-inverse::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\EDD4";
+}
+
+.icon-caret-left8::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\EDD5";
+}
+
+.icon-caret-right8::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\EDD6";
+}
+
+.icon-caret-up8::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\EDD7";
+}
+
+.icon-caret-down8::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\EDD8";
+}
+
+.icon-caret-left-solid8::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\EDD9";
+}
+
+.icon-caret-right-solid8::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\EDDA";
+}
+
+.icon-caret-up-solid8::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\EDDB";
+}
+
+.icon-caret-down-solid8::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\EDDC";
+}
+
+.icon-clear-formatting::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\EDDD";
+}
+
+.icon-superscript::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\EDDE";
+}
+
+.icon-subscript::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\EDDF";
+}
+
+.icon-strikethrough::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\EDE0";
+}
+
+.icon-export::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\EDE1";
+}
+
+.icon-export-mirrored::before {
+  font-family: "FabricMDL2Icons-6";
+  content: "\EDE2";
+}
+
+@font-face {
+  font-family: "FabricMDL2Icons-7";
+  src: url("https://cdn.jsdelivr.net/gh/microsoft/fluentui@master/packages/font-icons-mdl2/fonts/fabric-icons-7-2b97bb99.woff") format("woff");
+  font-style: normal;
+  font-weight: normal;
+}
+
+.icon-single-bookmark::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EDFF";
+}
+
+.icon-single-bookmark-solid::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EE00";
+}
+
+.icon-double-chevron-down::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EE04";
+}
+
+.icon-follow-user::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EE05";
+}
+
+.icon-reply-all::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EE0A";
+}
+
+.icon-workforce-management::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EE0F";
+}
+
+.icon-recruitment-management::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EE12";
+}
+
+.icon-questionnaire::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EE19";
+}
+
+.icon-manager-self-service::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EE23";
+}
+
+.icon-production-floor-management::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EE29";
+}
+
+.icon-product-release::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EE2E";
+}
+
+.icon-product-variant::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EE30";
+}
+
+.icon-reply-mirrored::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EE35";
+}
+
+.icon-reply-all-mirrored::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EE36";
+}
+
+.icon-medal::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EE38";
+}
+
+.icon-add-group::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EE3D";
+}
+
+.icon-questionnaire-mirrored::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EE4B";
+}
+
+.icon-cloud-import-export::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EE55";
+}
+
+.icon-temporary-user::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EE58";
+}
+
+.icon-caret-solid16::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EE62";
+}
+
+.icon-grouped-descending::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EE66";
+}
+
+.icon-grouped-ascending::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EE67";
+}
+
+.icon-away-status::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EE6A";
+}
+
+.icon-my-movies-tv::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EE6C";
+}
+
+.icon-generic-scan::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EE6F";
+}
+
+.icon-australian-rules::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EE70";
+}
+
+.icon-wifi-ethernet::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EE77";
+}
+
+.icon-trackers-mirrored::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EE92";
+}
+
+.icon-date-time-mirrored::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EE93";
+}
+
+.icon-stop-solid::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EE95";
+}
+
+.icon-double-chevron-up12::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EE96";
+}
+
+.icon-double-chevron-down12::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EE97";
+}
+
+.icon-double-chevron-left12::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EE98";
+}
+
+.icon-double-chevron-right12::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EE99";
+}
+
+.icon-calendar-agenda::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EE9A";
+}
+
+.icon-connect-virtual-machine::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EE9D";
+}
+
+.icon-add-event::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EEB5";
+}
+
+.icon-asset-library::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EEB6";
+}
+
+.icon-data-connection-library::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EEB7";
+}
+
+.icon-doc-library::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EEB8";
+}
+
+.icon-form-library::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EEB9";
+}
+
+.icon-form-library-mirrored::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EEBA";
+}
+
+.icon-report-library::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EEBB";
+}
+
+.icon-report-library-mirrored::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EEBC";
+}
+
+.icon-contact-card::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EEBD";
+}
+
+.icon-custom-list::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EEBE";
+}
+
+.icon-custom-list-mirrored::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EEBF";
+}
+
+.icon-issue-tracking::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EEC0";
+}
+
+.icon-issue-tracking-mirrored::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EEC1";
+}
+
+.icon-picture-library::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EEC2";
+}
+
+.icon-office-addins-logo::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EEC7";
+}
+
+.icon-offline-one-drive-parachute::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EEC8";
+}
+
+.icon-offline-one-drive-parachute-disabled::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EEC9";
+}
+
+.icon-triangle-solid-up12::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EECC";
+}
+
+.icon-triangle-solid-down12::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EECD";
+}
+
+.icon-triangle-solid-left12::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EECE";
+}
+
+.icon-triangle-solid-right12::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EECF";
+}
+
+.icon-triangle-up12::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EED0";
+}
+
+.icon-triangle-down12::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EED1";
+}
+
+.icon-triangle-left12::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EED2";
+}
+
+.icon-triangle-right12::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EED3";
+}
+
+.icon-arrow-up-right8::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EED4";
+}
+
+.icon-arrow-down-right8::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EED5";
+}
+
+.icon-document-set::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EED6";
+}
+
+.icon-go-to-dashboard::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EEED";
+}
+
+.icon-delve-analytics::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EEEE";
+}
+
+.icon-arrow-up-right-mirrored8::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EEEF";
+}
+
+.icon-arrow-down-right-mirrored8::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EEF0";
+}
+
+.icon-company-directory::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EF0D";
+}
+
+.icon-open-enrollment::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EF1C";
+}
+
+.icon-company-directory-mirrored::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EF2B";
+}
+
+.icon-one-drive-add::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EF32";
+}
+
+.icon-profile-search::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EF35";
+}
+
+.icon-header2::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EF36";
+}
+
+.icon-header3::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EF37";
+}
+
+.icon-header4::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EF38";
+}
+
+.icon-ringer-solid::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EF3A";
+}
+
+.icon-eyedropper::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EF3C";
+}
+
+.icon-market-down::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EF42";
+}
+
+.icon-calendar-work-week::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EF51";
+}
+
+.icon-side-panel::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EF52";
+}
+
+.icon-globe-favorite::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EF53";
+}
+
+.icon-caret-top-left-solid8::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EF54";
+}
+
+.icon-caret-top-right-solid8::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EF55";
+}
+
+.icon-view-all2::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EF56";
+}
+
+.icon-document-reply::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EF57";
+}
+
+.icon-player-settings::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EF58";
+}
+
+.icon-receipt-forward::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EF59";
+}
+
+.icon-receipt-reply::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EF5A";
+}
+
+.icon-receipt-check::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EF5B";
+}
+
+.icon-fax::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EF5C";
+}
+
+.icon-recurring-event::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EF5D";
+}
+
+.icon-reply-alt::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EF5E";
+}
+
+.icon-reply-all-alt::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EF5F";
+}
+
+.icon-edit-style::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EF60";
+}
+
+.icon-edit-mail::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EF61";
+}
+
+.icon-lifesaver::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EF62";
+}
+
+.icon-lifesaver-lock::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EF63";
+}
+
+.icon-inbox-check::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EF64";
+}
+
+.icon-folder-search::before {
+  font-family: "FabricMDL2Icons-7";
+  content: "\EF65";
+}
+
+@font-face {
+  font-family: "FabricMDL2Icons-8";
+  src: url("https://cdn.jsdelivr.net/gh/microsoft/fluentui@master/packages/font-icons-mdl2/fonts/fabric-icons-8-6fdf1528.woff") format("woff");
+  font-style: normal;
+  font-weight: normal;
+}
+
+.icon-collapse-menu::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\EF66";
+}
+
+.icon-expand-menu::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\EF67";
+}
+
+.icon-boards::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\EF68";
+}
+
+.icon-sun-add::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\EF69";
+}
+
+.icon-sun-question-mark::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\EF6A";
+}
+
+.icon-landscape-orientation::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\EF6B";
+}
+
+.icon-document-search::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\EF6C";
+}
+
+.icon-public-calendar::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\EF6D";
+}
+
+.icon-public-contact-card::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\EF6E";
+}
+
+.icon-public-email::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\EF6F";
+}
+
+.icon-public-folder::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\EF70";
+}
+
+.icon-word-document::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\EF71";
+}
+
+.icon-power-point-document::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\EF72";
+}
+
+.icon-excel-document::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\EF73";
+}
+
+.icon-grouped-list::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\EF74";
+}
+
+.icon-classroom-logo::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\EF75";
+}
+
+.icon-sections::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\EF76";
+}
+
+.icon-edit-photo::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\EF77";
+}
+
+.icon-starburst::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\EF78";
+}
+
+.icon-sharei-os::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\EF79";
+}
+
+.icon-air-tickets::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\EF7A";
+}
+
+.icon-pencil-reply::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\EF7B";
+}
+
+.icon-tiles2::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\EF7C";
+}
+
+.icon-skype-circle-check::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\EF7D";
+}
+
+.icon-skype-circle-clock::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\EF7E";
+}
+
+.icon-skype-circle-minus::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\EF7F";
+}
+
+.icon-skype-message::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\EF83";
+}
+
+.icon-closed-caption::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\EF84";
+}
+
+.icon-atp-logo::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\EF85";
+}
+
+.icon-office-forms-logo-inverse::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\EF86";
+}
+
+.icon-recycle-bin::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\EF87";
+}
+
+.icon-empty-recycle-bin::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\EF88";
+}
+
+.icon-hide2::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\EF89";
+}
+
+.icon-breadcrumb::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\EF8C";
+}
+
+.icon-birthday-cake::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\EF8D";
+}
+
+.icon-time-entry::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\EF95";
+}
+
+.icon-crm-processes::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\EFB1";
+}
+
+.icon-page-edit::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\EFB6";
+}
+
+.icon-page-arrow-right::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\EFB8";
+}
+
+.icon-page-remove::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\EFBA";
+}
+
+.icon-database::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\EFC7";
+}
+
+.icon-data-management-settings::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\EFC8";
+}
+
+.icon-crm-services::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\EFD2";
+}
+
+.icon-edit-contact::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\EFD3";
+}
+
+.icon-connect-contacts::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\EFD4";
+}
+
+.icon-app-icon-default-add::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\EFDA";
+}
+
+.icon-app-icon-default-list::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\EFDE";
+}
+
+.icon-activate-orders::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\EFE0";
+}
+
+.icon-deactivate-orders::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\EFE1";
+}
+
+.icon-product-catalog::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\EFE8";
+}
+
+.icon-scatter-chart::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\EFEB";
+}
+
+.icon-account-activity::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\EFF4";
+}
+
+.icon-document-management::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\EFFC";
+}
+
+.icon-crm-report::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\EFFE";
+}
+
+.icon-knowledge-article::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\F000";
+}
+
+.icon-relationship::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\F003";
+}
+
+.icon-home-verify::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\F00E";
+}
+
+.icon-zip-folder::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\F012";
+}
+
+.icon-survey-questions::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\F01B";
+}
+
+.icon-text-document::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\F029";
+}
+
+.icon-text-document-shared::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\F02B";
+}
+
+.icon-page-checked-out::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\F02C";
+}
+
+.icon-page-shared::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\F02D";
+}
+
+.icon-save-and-close::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\F038";
+}
+
+.icon-script::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\F03A";
+}
+
+.icon-archive::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\F03F";
+}
+
+.icon-activity-feed::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\F056";
+}
+
+.icon-compare::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\F057";
+}
+
+.icon-event-date::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\F059";
+}
+
+.icon-arrow-up-right::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\F069";
+}
+
+.icon-caret-right::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\F06B";
+}
+
+.icon-set-action::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\F071";
+}
+
+.icon-chat-bot::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\F08B";
+}
+
+.icon-caret-solid-left::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\F08D";
+}
+
+.icon-caret-solid-down::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\F08E";
+}
+
+.icon-caret-solid-right::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\F08F";
+}
+
+.icon-caret-solid-up::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\F090";
+}
+
+.icon-power-apps-logo::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\F091";
+}
+
+.icon-power-apps2-logo::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\F092";
+}
+
+.icon-search-issue::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\F09A";
+}
+
+.icon-search-issue-mirrored::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\F09B";
+}
+
+.icon-fabric-asset-library::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\F09C";
+}
+
+.icon-fabric-data-connection-library::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\F09D";
+}
+
+.icon-fabric-doc-library::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\F09E";
+}
+
+.icon-fabric-form-library::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\F09F";
+}
+
+.icon-fabric-form-library-mirrored::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\F0A0";
+}
+
+.icon-fabric-report-library::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\F0A1";
+}
+
+.icon-fabric-report-library-mirrored::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\F0A2";
+}
+
+.icon-fabric-public-folder::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\F0A3";
+}
+
+.icon-fabric-folder-search::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\F0A4";
+}
+
+.icon-fabric-moveto-folder::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\F0A5";
+}
+
+.icon-fabric-unsync-folder::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\F0A6";
+}
+
+.icon-fabric-sync-folder::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\F0A7";
+}
+
+.icon-fabric-open-folder-horizontal::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\F0A8";
+}
+
+.icon-fabric-folder::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\F0A9";
+}
+
+.icon-fabric-folder-fill::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\F0AA";
+}
+
+.icon-fabric-new-folder::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\F0AB";
+}
+
+.icon-fabric-picture-library::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\F0AC";
+}
+
+.icon-photo-video-media::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\F0B1";
+}
+
+.icon-add-favorite::before {
+  font-family: "FabricMDL2Icons-8";
+  content: "\F0C8";
+}
+
+@font-face {
+  font-family: "FabricMDL2Icons-9";
+  src: url("https://cdn.jsdelivr.net/gh/microsoft/fluentui@master/packages/font-icons-mdl2/fonts/fabric-icons-9-c6162b42.woff") format("woff");
+  font-style: normal;
+  font-weight: normal;
+}
+
+.icon-add-favorite-fill::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F0C9";
+}
+
+.icon-buffer-time-before::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F0CF";
+}
+
+.icon-buffer-time-after::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F0D0";
+}
+
+.icon-buffer-time-both::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F0D1";
+}
+
+.icon-publish-content::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F0D4";
+}
+
+.icon-clipboard-list::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F0E3";
+}
+
+.icon-clipboard-list-mirrored::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F0E4";
+}
+
+.icon-canned-chat::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F0F2";
+}
+
+.icon-skype-for-business-logo::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F0FC";
+}
+
+.icon-tab-center::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F100";
+}
+
+.icon-page-checkedin::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F104";
+}
+
+.icon-page-list::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F106";
+}
+
+.icon-read-out-loud::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F112";
+}
+
+.icon-caret-bottom-left-solid8::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F121";
+}
+
+.icon-caret-bottom-right-solid8::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F122";
+}
+
+.icon-folder-horizontal::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F12B";
+}
+
+.icon-microsoft-staffhub-logo::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F130";
+}
+
+.icon-giftbox-open::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F133";
+}
+
+.icon-status-circle-outer::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F136";
+}
+
+.icon-status-circle-inner::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F137";
+}
+
+.icon-status-circle-ring::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F138";
+}
+
+.icon-status-triangle-outer::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F139";
+}
+
+.icon-status-triangle-inner::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F13A";
+}
+
+.icon-status-triangle-exclamation::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F13B";
+}
+
+.icon-status-circle-exclamation::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F13C";
+}
+
+.icon-status-circle-error-x::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F13D";
+}
+
+.icon-status-circle-info::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F13F";
+}
+
+.icon-status-circle-block::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F140";
+}
+
+.icon-status-circle-block2::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F141";
+}
+
+.icon-status-circle-question-mark::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F142";
+}
+
+.icon-status-circle-sync::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F143";
+}
+
+.icon-toll::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F160";
+}
+
+.icon-explore-content-single::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F164";
+}
+
+.icon-collapse-content::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F165";
+}
+
+.icon-collapse-content-single::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F166";
+}
+
+.icon-info-solid::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F167";
+}
+
+.icon-group-list::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F168";
+}
+
+.icon-progress-ring-dots::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F16A";
+}
+
+.icon-calories-add::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F172";
+}
+
+.icon-branch-fork::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F173";
+}
+
+.icon-mute-chat::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F17A";
+}
+
+.icon-add-home::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F17B";
+}
+
+.icon-add-work::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F17C";
+}
+
+.icon-mobile-report::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F18A";
+}
+
+.icon-scale-volume::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F18C";
+}
+
+.icon-hard-drive-group::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F18F";
+}
+
+.icon-fast-mode::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F19A";
+}
+
+.icon-toggle-left::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F19E";
+}
+
+.icon-toggle-right::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F19F";
+}
+
+.icon-triangle-shape::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F1A7";
+}
+
+.icon-rectangle-shape::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F1A9";
+}
+
+.icon-cube-shape::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F1AA";
+}
+
+.icon-trophy2::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F1AE";
+}
+
+.icon-bucket-color::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F1B6";
+}
+
+.icon-bucket-color-fill::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F1B7";
+}
+
+.icon-taskboard::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F1C2";
+}
+
+.icon-single-column::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F1D3";
+}
+
+.icon-double-column::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F1D4";
+}
+
+.icon-triple-column::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F1D5";
+}
+
+.icon-column-left-two-thirds::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F1D6";
+}
+
+.icon-column-right-two-thirds::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F1D7";
+}
+
+.icon-access-logo-fill::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F1DB";
+}
+
+.icon-analytics-logo::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F1DE";
+}
+
+.icon-analytics-query::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F1DF";
+}
+
+.icon-new-analytics-query::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F1E0";
+}
+
+.icon-analytics-report::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F1E1";
+}
+
+.icon-word-logo::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F1E3";
+}
+
+.icon-word-logo-fill::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F1E4";
+}
+
+.icon-excel-logo::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F1E5";
+}
+
+.icon-excel-logo-fill::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F1E6";
+}
+
+.icon-one-note-logo::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F1E7";
+}
+
+.icon-one-note-logo-fill::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F1E8";
+}
+
+.icon-outlook-logo::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F1E9";
+}
+
+.icon-outlook-logo-fill::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F1EA";
+}
+
+.icon-power-point-logo::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F1EB";
+}
+
+.icon-power-point-logo-fill::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F1EC";
+}
+
+.icon-publisher-logo::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F1ED";
+}
+
+.icon-publisher-logo-fill::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F1EE";
+}
+
+.icon-schedule-event-action::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F1EF";
+}
+
+.icon-flame-solid::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F1F3";
+}
+
+.icon-server-processes::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F1FE";
+}
+
+.icon-server::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F201";
+}
+
+.icon-save-all::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F203";
+}
+
+.icon-linked-in-logo::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F20A";
+}
+
+.icon-decimals::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F218";
+}
+
+.icon-side-panel-mirrored::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F221";
+}
+
+.icon-protect-restrict::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F22A";
+}
+
+.icon-blog::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F22B";
+}
+
+.icon-unknown-mirrored::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F22E";
+}
+
+.icon-public-contact-card-mirrored::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F230";
+}
+
+.icon-grid-view-small::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F232";
+}
+
+.icon-grid-view-medium::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F233";
+}
+
+.icon-grid-view-large::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F234";
+}
+
+.icon-step::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F241";
+}
+
+.icon-step-insert::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F242";
+}
+
+.icon-step-shared::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F243";
+}
+
+.icon-step-shared-add::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F244";
+}
+
+.icon-step-shared-insert::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F245";
+}
+
+.icon-view-dashboard::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F246";
+}
+
+.icon-view-list::before {
+  font-family: "FabricMDL2Icons-9";
+  content: "\F247";
+}
+
+@font-face {
+  font-family: "FabricMDL2Icons-10";
+  src: url("https://cdn.jsdelivr.net/gh/microsoft/fluentui@master/packages/font-icons-mdl2/fonts/fabric-icons-10-c4ded8e4.woff") format("woff");
+  font-style: normal;
+  font-weight: normal;
+}
+
+.icon-view-list-group::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F248";
+}
+
+.icon-view-list-tree::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F249";
+}
+
+.icon-trigger-auto::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F24A";
+}
+
+.icon-trigger-user::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F24B";
+}
+
+.icon-pivot-chart::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F24C";
+}
+
+.icon-stacked-bar-chart::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F24D";
+}
+
+.icon-stacked-line-chart::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F24E";
+}
+
+.icon-build-queue::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F24F";
+}
+
+.icon-build-queue-new::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F250";
+}
+
+.icon-user-followed::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F25C";
+}
+
+.icon-contact-link::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F25F";
+}
+
+.icon-stack::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F26F";
+}
+
+.icon-bullseye::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F272";
+}
+
+.icon-venn-diagram::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F273";
+}
+
+.icon-five-tile-grid::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F274";
+}
+
+.icon-focal-point::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F277";
+}
+
+.icon-insert::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F278";
+}
+
+.icon-ringer-remove::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F279";
+}
+
+.icon-teams-logo-inverse::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F27A";
+}
+
+.icon-teams-logo::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F27B";
+}
+
+.icon-teams-logo-fill::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F27C";
+}
+
+.icon-skype-for-business-logo-fill::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F27D";
+}
+
+.icon-sharepoint-logo::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F27E";
+}
+
+.icon-sharepoint-logo-fill::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F27F";
+}
+
+.icon-delve-logo::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F280";
+}
+
+.icon-delve-logo-fill::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F281";
+}
+
+.icon-office-video-logo::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F282";
+}
+
+.icon-office-video-logo-fill::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F283";
+}
+
+.icon-exchange-logo::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F284";
+}
+
+.icon-exchange-logo-fill::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F285";
+}
+
+.icon-signin::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F286";
+}
+
+.icon-document-approval::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F28B";
+}
+
+.icon-clone-to-desktop::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F28C";
+}
+
+.icon-install-to-drive::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F28D";
+}
+
+.icon-blur::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F28E";
+}
+
+.icon-build::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F28F";
+}
+
+.icon-process-meta-task::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F290";
+}
+
+.icon-branch-fork2::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F291";
+}
+
+.icon-branch-locked::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F292";
+}
+
+.icon-branch-commit::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F293";
+}
+
+.icon-branch-compare::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F294";
+}
+
+.icon-branch-merge::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F295";
+}
+
+.icon-branch-pull-request::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F296";
+}
+
+.icon-branch-search::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F297";
+}
+
+.icon-branch-shelveset::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F298";
+}
+
+.icon-raw-source::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F299";
+}
+
+.icon-merge-duplicate::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F29A";
+}
+
+.icon-rows-group::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F29B";
+}
+
+.icon-rows-child::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F29C";
+}
+
+.icon-deploy::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F29D";
+}
+
+.icon-redeploy::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F29E";
+}
+
+.icon-server-enviroment::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F29F";
+}
+
+.icon-visio-diagram::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F2A0";
+}
+
+.icon-highlight-mapped-shapes::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F2A1";
+}
+
+.icon-text-callout::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F2A2";
+}
+
+.icon-icon-sets-flag::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F2A4";
+}
+
+.icon-visio-logo::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F2A7";
+}
+
+.icon-visio-logo-fill::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F2A8";
+}
+
+.icon-visio-document::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F2A9";
+}
+
+.icon-timeline-progress::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F2AA";
+}
+
+.icon-timeline-delivery::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F2AB";
+}
+
+.icon-backlog::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F2AC";
+}
+
+.icon-team-favorite::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F2AD";
+}
+
+.icon-task-group::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F2AE";
+}
+
+.icon-task-group-mirrored::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F2AF";
+}
+
+.icon-scope-template::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F2B0";
+}
+
+.icon-assessment-group-template::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F2B1";
+}
+
+.icon-new-team-project::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F2B2";
+}
+
+.icon-comment-add::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F2B3";
+}
+
+.icon-comment-next::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F2B4";
+}
+
+.icon-comment-previous::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F2B5";
+}
+
+.icon-shop-server::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F2B6";
+}
+
+.icon-locale-language::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F2B7";
+}
+
+.icon-query-list::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F2B8";
+}
+
+.icon-user-sync::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F2B9";
+}
+
+.icon-user-pause::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F2BA";
+}
+
+.icon-streaming-off::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F2BB";
+}
+
+.icon-arrow-tall-up-left::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F2BD";
+}
+
+.icon-arrow-tall-up-right::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F2BE";
+}
+
+.icon-arrow-tall-down-left::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F2BF";
+}
+
+.icon-arrow-tall-down-right::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F2C0";
+}
+
+.icon-field-empty::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F2C1";
+}
+
+.icon-field-filled::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F2C2";
+}
+
+.icon-field-changed::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F2C3";
+}
+
+.icon-field-not-changed::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F2C4";
+}
+
+.icon-ringer-off::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F2C5";
+}
+
+.icon-play-resume::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F2C6";
+}
+
+.icon-bulleted-list2::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F2C7";
+}
+
+.icon-bulleted-list2-mirrored::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F2C8";
+}
+
+.icon-image-crosshair::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F2C9";
+}
+
+.icon-git-graph::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F2CA";
+}
+
+.icon-repo::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F2CB";
+}
+
+.icon-repo-solid::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F2CC";
+}
+
+.icon-folder-query::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F2CD";
+}
+
+.icon-folder-list::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F2CE";
+}
+
+.icon-folder-list-mirrored::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F2CF";
+}
+
+.icon-location-outline::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F2D0";
+}
+
+.icon-poi-solid::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F2D1";
+}
+
+.icon-calculator-not-equal-to::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F2D2";
+}
+
+.icon-box-subtract-solid::before {
+  font-family: "FabricMDL2Icons-10";
+  content: "\F2D3";
+}
+
+@font-face {
+  font-family: "FabricMDL2Icons-11";
+  src: url("https://cdn.jsdelivr.net/gh/microsoft/fluentui@master/packages/font-icons-mdl2/fonts/fabric-icons-11-2a8393d6.woff") format("woff");
+  font-style: normal;
+  font-weight: normal;
+}
+
+.icon-box-addition-solid::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F2D4";
+}
+
+.icon-box-multiply-solid::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F2D5";
+}
+
+.icon-box-play-solid::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F2D6";
+}
+
+.icon-box-checkmark-solid::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F2D7";
+}
+
+.icon-circle-pause-solid::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F2D8";
+}
+
+.icon-circle-pause::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F2D9";
+}
+
+.icon-msn-videos-solid::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F2DA";
+}
+
+.icon-circle-stop-solid::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F2DB";
+}
+
+.icon-circle-stop::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F2DC";
+}
+
+.icon-navigate-back::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F2DD";
+}
+
+.icon-navigate-back-mirrored::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F2DE";
+}
+
+.icon-navigate-forward::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F2DF";
+}
+
+.icon-navigate-forward-mirrored::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F2E0";
+}
+
+.icon-unknown-solid::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F2E1";
+}
+
+.icon-unknown-mirrored-solid::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F2E2";
+}
+
+.icon-circle-addition::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F2E3";
+}
+
+.icon-circle-addition-solid::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F2E4";
+}
+
+.icon-file-pdb::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F2E5";
+}
+
+.icon-file-template::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F2E6";
+}
+
+.icon-file-sql::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F2E7";
+}
+
+.icon-file-java::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F2E8";
+}
+
+.icon-file-aspx::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F2E9";
+}
+
+.icon-file-css::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F2EA";
+}
+
+.icon-file-sass::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F2EB";
+}
+
+.icon-file-less::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F2EC";
+}
+
+.icon-file-html::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F2ED";
+}
+
+.icon-java-script-language::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F2EE";
+}
+
+.icon-c-sharp-language::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F2EF";
+}
+
+.icon-c-sharp::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F2F0";
+}
+
+.icon-visual-basic-language::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F2F1";
+}
+
+.icon-vb::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F2F2";
+}
+
+.icon-c-plus-plus-language::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F2F3";
+}
+
+.icon-c-plus-plus::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F2F4";
+}
+
+.icon-f-sharp-language::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F2F5";
+}
+
+.icon-f-sharp::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F2F6";
+}
+
+.icon-type-script-language::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F2F7";
+}
+
+.icon-python-language::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F2F8";
+}
+
+.icon-py::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F2F9";
+}
+
+.icon-coffee-script::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F2FA";
+}
+
+.icon-mark-down-language::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F2FB";
+}
+
+.icon-full-width::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F2FE";
+}
+
+.icon-full-width-edit::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F2FF";
+}
+
+.icon-plug::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F300";
+}
+
+.icon-plug-solid::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F301";
+}
+
+.icon-plug-connected::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F302";
+}
+
+.icon-plug-disconnected::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F303";
+}
+
+.icon-unlock-solid::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F304";
+}
+
+.icon-variable::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F305";
+}
+
+.icon-parameter::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F306";
+}
+
+.icon-comment-urgent::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F307";
+}
+
+.icon-storyboard::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F308";
+}
+
+.icon-diff-inline::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F309";
+}
+
+.icon-diff-side-by-side::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F30A";
+}
+
+.icon-image-diff::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F30B";
+}
+
+.icon-image-pixel::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F30C";
+}
+
+.icon-file-bug::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F30D";
+}
+
+.icon-file-code::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F30E";
+}
+
+.icon-file-comment::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F30F";
+}
+
+.icon-business-hours-sign::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F310";
+}
+
+.icon-file-image::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F311";
+}
+
+.icon-file-symlink::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F312";
+}
+
+.icon-auto-fill-template::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F313";
+}
+
+.icon-work-item::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F314";
+}
+
+.icon-work-item-bug::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F315";
+}
+
+.icon-log-remove::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F316";
+}
+
+.icon-column-options::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F317";
+}
+
+.icon-packages::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F318";
+}
+
+.icon-build-issue::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F319";
+}
+
+.icon-assessment-group::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F31A";
+}
+
+.icon-variable-group::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F31B";
+}
+
+.icon-full-history::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F31C";
+}
+
+.icon-wheelchair::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F31F";
+}
+
+.icon-single-column-edit::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F321";
+}
+
+.icon-double-column-edit::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F322";
+}
+
+.icon-triple-column-edit::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F323";
+}
+
+.icon-column-left-two-thirds-edit::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F324";
+}
+
+.icon-column-right-two-thirds-edit::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F325";
+}
+
+.icon-stream-logo::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F329";
+}
+
+.icon-passive-authentication::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F32A";
+}
+
+.icon-alert-solid::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F331";
+}
+
+.icon-megaphone-solid::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F332";
+}
+
+.icon-task-solid::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F333";
+}
+
+.icon-configuration-solid::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F334";
+}
+
+.icon-bug-solid::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F335";
+}
+
+.icon-crown-solid::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F336";
+}
+
+.icon-trophy2-solid::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F337";
+}
+
+.icon-quick-note-solid::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F338";
+}
+
+.icon-construction-cone-solid::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F339";
+}
+
+.icon-page-list-solid::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F33A";
+}
+
+.icon-page-list-mirrored-solid::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F33B";
+}
+
+.icon-starburst-solid::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F33C";
+}
+
+.icon-reading-mode-solid::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F33D";
+}
+
+.icon-sad-solid::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F33E";
+}
+
+.icon-health-solid::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F33F";
+}
+
+.icon-shield-solid::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F340";
+}
+
+.icon-gift-box-solid::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F341";
+}
+
+.icon-shopping-cart-solid::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F342";
+}
+
+.icon-mail-solid::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F343";
+}
+
+.icon-chat-solid::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F344";
+}
+
+.icon-ribbon-solid::before {
+  font-family: "FabricMDL2Icons-11";
+  content: "\F345";
+}
+
+@font-face {
+  font-family: "FabricMDL2Icons-12";
+  src: url("https://cdn.jsdelivr.net/gh/microsoft/fluentui@master/packages/font-icons-mdl2/fonts/fabric-icons-12-7e945a1e.woff") format("woff");
+  font-style: normal;
+  font-weight: normal;
+}
+
+.icon-financial-solid::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F346";
+}
+
+.icon-financial-mirrored-solid::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F347";
+}
+
+.icon-headset-solid::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F348";
+}
+
+.icon-permissions-solid::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F349";
+}
+
+.icon-parking-solid::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F34A";
+}
+
+.icon-parking-mirrored-solid::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F34B";
+}
+
+.icon-diamond-solid::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F34C";
+}
+
+.icon-asterisk-solid::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F34D";
+}
+
+.icon-offline-storage-solid::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F34E";
+}
+
+.icon-bank-solid::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F34F";
+}
+
+.icon-decision-solid::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F350";
+}
+
+.icon-parachute::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F351";
+}
+
+.icon-parachute-solid::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F352";
+}
+
+.icon-filters-solid::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F353";
+}
+
+.icon-color-solid::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F354";
+}
+
+.icon-review-solid::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F355";
+}
+
+.icon-review-request-solid::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F356";
+}
+
+.icon-review-request-mirrored-solid::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F357";
+}
+
+.icon-review-response-solid::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F358";
+}
+
+.icon-feedback-request-solid::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F359";
+}
+
+.icon-feedback-request-mirrored-solid::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F35A";
+}
+
+.icon-feedback-response-solid::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F35B";
+}
+
+.icon-work-item-bar::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F35C";
+}
+
+.icon-work-item-bar-solid::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F35D";
+}
+
+.icon-separator::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F35E";
+}
+
+.icon-navigate-external-inline::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F35F";
+}
+
+.icon-plan-view::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F360";
+}
+
+.icon-timeline-matrix-view::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F361";
+}
+
+.icon-engineering-group::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F362";
+}
+
+.icon-project-collection::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F363";
+}
+
+.icon-caret-bottom-right-center8::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F364";
+}
+
+.icon-caret-bottom-left-center8::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F365";
+}
+
+.icon-caret-top-right-center8::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F366";
+}
+
+.icon-caret-top-left-center8::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F367";
+}
+
+.icon-donut-chart::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F368";
+}
+
+.icon-chevron-unfold10::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F369";
+}
+
+.icon-chevron-fold10::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F36A";
+}
+
+.icon-double-chevron-down8::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F36B";
+}
+
+.icon-double-chevron-up8::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F36C";
+}
+
+.icon-double-chevron-left8::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F36D";
+}
+
+.icon-double-chevron-right8::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F36E";
+}
+
+.icon-chevron-down-end6::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F36F";
+}
+
+.icon-chevron-up-end6::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F370";
+}
+
+.icon-chevron-left-end6::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F371";
+}
+
+.icon-chevron-right-end6::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F372";
+}
+
+.icon-context-menu::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F37C";
+}
+
+.icon-azure-api-management::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F37F";
+}
+
+.icon-azure-service-endpoint::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F380";
+}
+
+.icon-vsts-logo::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F381";
+}
+
+.icon-vsts-alt-logo1::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F382";
+}
+
+.icon-vsts-alt-logo2::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F383";
+}
+
+.icon-file-type-solution::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F387";
+}
+
+.icon-word-logo-inverse16::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F390";
+}
+
+.icon-word-logo16::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F391";
+}
+
+.icon-word-logo-fill16::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F392";
+}
+
+.icon-power-point-logo-inverse16::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F393";
+}
+
+.icon-power-point-logo16::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F394";
+}
+
+.icon-power-point-logo-fill16::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F395";
+}
+
+.icon-excel-logo-inverse16::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F396";
+}
+
+.icon-excel-logo16::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F397";
+}
+
+.icon-excel-logo-fill16::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F398";
+}
+
+.icon-one-note-logo-inverse16::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F399";
+}
+
+.icon-one-note-logo16::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F39A";
+}
+
+.icon-one-note-logo-fill16::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F39B";
+}
+
+.icon-outlook-logo-inverse16::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F39C";
+}
+
+.icon-outlook-logo16::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F39D";
+}
+
+.icon-outlook-logo-fill16::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F39E";
+}
+
+.icon-publisher-logo-inverse16::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F39F";
+}
+
+.icon-publisher-logo16::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F3A0";
+}
+
+.icon-publisher-logo-fill16::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F3A1";
+}
+
+.icon-visio-logo-inverse16::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F3A2";
+}
+
+.icon-visio-logo16::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F3A3";
+}
+
+.icon-visio-logo-fill16::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F3A4";
+}
+
+.icon-test-beaker::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F3A5";
+}
+
+.icon-test-beaker-solid::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F3A6";
+}
+
+.icon-test-explore-solid::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F3A7";
+}
+
+.icon-test-auto-solid::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F3A8";
+}
+
+.icon-test-user-solid::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F3A9";
+}
+
+.icon-test-impact-solid::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F3AA";
+}
+
+.icon-test-plan::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F3AB";
+}
+
+.icon-test-step::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F3AC";
+}
+
+.icon-test-parameter::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F3AD";
+}
+
+.icon-test-suite::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F3AE";
+}
+
+.icon-test-case::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F3AF";
+}
+
+.icon-sprint::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F3B0";
+}
+
+.icon-sign-out::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F3B1";
+}
+
+.icon-trigger-approval::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F3B2";
+}
+
+.icon-rocket::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F3B3";
+}
+
+.icon-azure-key-vault::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F3B4";
+}
+
+.icon-onboarding::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F3BA";
+}
+
+.icon-transition::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F3BC";
+}
+
+.icon-like-solid::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F3BF";
+}
+
+.icon-dislike-solid::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F3C0";
+}
+
+.icon-crm-customer-insights-app::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F3C8";
+}
+
+.icon-edit-create::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F3C9";
+}
+
+.icon-play-reverse-resume::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F3E4";
+}
+
+.icon-play-reverse::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F3E5";
+}
+
+.icon-search-data::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F3F1";
+}
+
+.icon-un-set-color::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F3F9";
+}
+
+.icon-decline-call::before {
+  font-family: "FabricMDL2Icons-12";
+  content: "\F405";
+}
+
+@font-face {
+  font-family: "FabricMDL2Icons-13";
+  src: url("https://cdn.jsdelivr.net/gh/microsoft/fluentui@master/packages/font-icons-mdl2/fonts/fabric-icons-13-c3989a02.woff") format("woff");
+  font-style: normal;
+  font-weight: normal;
+}
+
+.icon-rectangular-clipping::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F407";
+}
+
+.icon-teams-logo16::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F40A";
+}
+
+.icon-teams-logo-fill16::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F40B";
+}
+
+.icon-spacer::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F40D";
+}
+
+.icon-skype-logo16::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F40E";
+}
+
+.icon-skype-for-business-logo16::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F40F";
+}
+
+.icon-skype-for-business-logo-fill16::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F410";
+}
+
+.icon-filter-solid::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F412";
+}
+
+.icon-mail-undelivered::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F415";
+}
+
+.icon-mail-tentative::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F416";
+}
+
+.icon-mail-tentative-mirrored::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F417";
+}
+
+.icon-mail-reminder::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F418";
+}
+
+.icon-receipt-undelivered::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F419";
+}
+
+.icon-receipt-tentative::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F41A";
+}
+
+.icon-receipt-tentative-mirrored::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F41B";
+}
+
+.icon-inbox::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F41C";
+}
+
+.icon-irm-reply::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F41D";
+}
+
+.icon-irm-reply-mirrored::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F41E";
+}
+
+.icon-irm-forward::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F41F";
+}
+
+.icon-irm-forward-mirrored::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F420";
+}
+
+.icon-voicemail-irm::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F421";
+}
+
+.icon-event-accepted::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F422";
+}
+
+.icon-event-tentative::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F423";
+}
+
+.icon-event-tentative-mirrored::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F424";
+}
+
+.icon-event-declined::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F425";
+}
+
+.icon-id-badge::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F427";
+}
+
+.icon-background-color::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F42B";
+}
+
+.icon-office-forms-logo-inverse16::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F433";
+}
+
+.icon-office-forms-logo::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F434";
+}
+
+.icon-office-forms-logo-fill::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F435";
+}
+
+.icon-office-forms-logo16::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F436";
+}
+
+.icon-office-forms-logo-fill16::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F437";
+}
+
+.icon-office-forms-logo-inverse24::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F43A";
+}
+
+.icon-office-forms-logo24::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F43B";
+}
+
+.icon-office-forms-logo-fill24::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F43C";
+}
+
+.icon-page-lock::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F43F";
+}
+
+.icon-not-executed::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F440";
+}
+
+.icon-not-impacted-solid::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F441";
+}
+
+.icon-field-read-only::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F442";
+}
+
+.icon-field-required::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F443";
+}
+
+.icon-backlog-board::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F444";
+}
+
+.icon-external-build::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F445";
+}
+
+.icon-external-tfvc::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F446";
+}
+
+.icon-external-xaml::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F447";
+}
+
+.icon-issue-solid::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F448";
+}
+
+.icon-defect-solid::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F449";
+}
+
+.icon-ladybug-solid::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F44A";
+}
+
+.icon-nuget-logo::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F44C";
+}
+
+.icon-tfvc-logo::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F44D";
+}
+
+.icon-project-logo32::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F47E";
+}
+
+.icon-project-logo-fill32::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F47F";
+}
+
+.icon-project-logo16::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F480";
+}
+
+.icon-project-logo-fill16::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F481";
+}
+
+.icon-sway-logo32::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F482";
+}
+
+.icon-sway-logo-fill32::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F483";
+}
+
+.icon-sway-logo16::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F484";
+}
+
+.icon-sway-logo-fill16::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F485";
+}
+
+.icon-class-notebook-logo32::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F486";
+}
+
+.icon-class-notebook-logo-fill32::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F487";
+}
+
+.icon-class-notebook-logo16::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F488";
+}
+
+.icon-class-notebook-logo-fill16::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F489";
+}
+
+.icon-class-notebook-logo-inverse32::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F48A";
+}
+
+.icon-class-notebook-logo-inverse16::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F48B";
+}
+
+.icon-staff-notebook-logo32::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F48C";
+}
+
+.icon-staff-notebook-logo-fill32::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F48D";
+}
+
+.icon-staff-notebook-logo16::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F48E";
+}
+
+.icon-staff-notebook-logo-fill16::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F48F";
+}
+
+.icon-staff-notebook-logo-inverted32::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F490";
+}
+
+.icon-staff-notebook-logo-inverted16::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F491";
+}
+
+.icon-kaizala-logo::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F492";
+}
+
+.icon-task-logo::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F493";
+}
+
+.icon-protection-center-logo32::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F494";
+}
+
+.icon-gallatin-logo::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F496";
+}
+
+.icon-globe2::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F49A";
+}
+
+.icon-guitar::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F49B";
+}
+
+.icon-breakfast::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F49C";
+}
+
+.icon-brunch::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F49D";
+}
+
+.icon-beer-mug::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F49E";
+}
+
+.icon-vacation::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F49F";
+}
+
+.icon-teeth::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F4A0";
+}
+
+.icon-taxi::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F4A1";
+}
+
+.icon-chopsticks::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F4A2";
+}
+
+.icon-sync-occurence::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F4A3";
+}
+
+.icon-unsync-occurence::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F4A4";
+}
+
+.icon-gif::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F4A9";
+}
+
+.icon-primary-calendar::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F4AE";
+}
+
+.icon-search-calendar::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F4AF";
+}
+
+.icon-video-off::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F4B0";
+}
+
+.icon-microsoft-flow-logo::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F4B1";
+}
+
+.icon-business-center-logo::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F4B2";
+}
+
+.icon-to-do-logo-bottom::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F4B3";
+}
+
+.icon-to-do-logo-top::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F4B4";
+}
+
+.icon-edit-solid12::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F4B5";
+}
+
+.icon-edit-solid-mirrored12::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F4B6";
+}
+
+.icon-uneditable-solid12::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F4B7";
+}
+
+.icon-uneditable-solid-mirrored12::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F4B8";
+}
+
+.icon-uneditable-mirrored::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F4B9";
+}
+
+.icon-admin-a-logo32::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F4BA";
+}
+
+.icon-admin-a-logo-fill32::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F4BB";
+}
+
+.icon-to-do-logo-inverse::before {
+  font-family: "FabricMDL2Icons-13";
+  content: "\F4BC";
+}
+
+@font-face {
+  font-family: "FabricMDL2Icons-14";
+  src: url("https://cdn.jsdelivr.net/gh/microsoft/fluentui@master/packages/font-icons-mdl2/fonts/fabric-icons-14-5cf58db8.woff") format("woff");
+  font-style: normal;
+  font-weight: normal;
+}
+
+.icon-snooze::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F4BD";
+}
+
+.icon-waffle-office365::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F4E0";
+}
+
+.icon-image-search::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F4E8";
+}
+
+.icon-news-search::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F4E9";
+}
+
+.icon-video-search::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F4EA";
+}
+
+.icon-r::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F4EB";
+}
+
+.icon-font-color-a::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F4EC";
+}
+
+.icon-font-color-swatch::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F4ED";
+}
+
+.icon-light-weight::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F4EE";
+}
+
+.icon-normal-weight::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F4EF";
+}
+
+.icon-semibold-weight::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F4F0";
+}
+
+.icon-group-object::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F4F1";
+}
+
+.icon-ungroup-object::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F4F2";
+}
+
+.icon-align-horizontal-left::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F4F3";
+}
+
+.icon-align-horizontal-center::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F4F4";
+}
+
+.icon-align-horizontal-right::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F4F5";
+}
+
+.icon-align-vertical-top::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F4F6";
+}
+
+.icon-align-vertical-center::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F4F7";
+}
+
+.icon-align-vertical-bottom::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F4F8";
+}
+
+.icon-horizontal-distribute-center::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F4F9";
+}
+
+.icon-vertical-distribute-center::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F4FA";
+}
+
+.icon-ellipse::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F4FB";
+}
+
+.icon-line::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F4FC";
+}
+
+.icon-octagon::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F4FD";
+}
+
+.icon-hexagon::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F4FE";
+}
+
+.icon-pentagon::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F4FF";
+}
+
+.icon-right-triangle::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F500";
+}
+
+.icon-half-circle::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F501";
+}
+
+.icon-quarter-circle::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F502";
+}
+
+.icon-three-quarter-circle::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F503";
+}
+
+.icon-6-point-star::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F504";
+}
+
+.icon-12-point-star::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F505";
+}
+
+.icon-arrange-bring-to-front::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F506";
+}
+
+.icon-arrange-send-to-back::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F507";
+}
+
+.icon-arrange-send-backward::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F508";
+}
+
+.icon-arrange-bring-forward::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F509";
+}
+
+.icon-border-dash::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F50A";
+}
+
+.icon-border-dot::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F50B";
+}
+
+.icon-line-style::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F50C";
+}
+
+.icon-line-thickness::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F50D";
+}
+
+.icon-window-edit::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F50E";
+}
+
+.icon-hint-text::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F50F";
+}
+
+.icon-media-add::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F510";
+}
+
+.icon-anchor-lock::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F511";
+}
+
+.icon-auto-height::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F512";
+}
+
+.icon-chart-series::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F513";
+}
+
+.icon-chart-x-angle::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F514";
+}
+
+.icon-chart-y-angle::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F515";
+}
+
+.icon-combobox::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F516";
+}
+
+.icon-line-spacing::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F517";
+}
+
+.icon-padding::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F518";
+}
+
+.icon-padding-top::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F519";
+}
+
+.icon-padding-bottom::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F51A";
+}
+
+.icon-padding-left::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F51B";
+}
+
+.icon-padding-right::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F51C";
+}
+
+.icon-navigation-flipper::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F51D";
+}
+
+.icon-align-justify::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F51E";
+}
+
+.icon-text-overflow::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F51F";
+}
+
+.icon-visuals-folder::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F520";
+}
+
+.icon-visuals-store::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F521";
+}
+
+.icon-picture-center::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F522";
+}
+
+.icon-picture-fill::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F523";
+}
+
+.icon-picture-position::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F524";
+}
+
+.icon-picture-stretch::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F525";
+}
+
+.icon-picture-tile::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F526";
+}
+
+.icon-slider::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F527";
+}
+
+.icon-slider-handle-size::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F528";
+}
+
+.icon-default-ratio::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F529";
+}
+
+.icon-number-sequence::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F52A";
+}
+
+.icon-guid::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F52B";
+}
+
+.icon-report-add::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F52C";
+}
+
+.icon-dashboard-add::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F52D";
+}
+
+.icon-map-pin-solid::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F52E";
+}
+
+.icon-web-publish::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F52F";
+}
+
+.icon-pie-single-solid::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F530";
+}
+
+.icon-blocked-solid::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F531";
+}
+
+.icon-drill-down::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F532";
+}
+
+.icon-drill-down-solid::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F533";
+}
+
+.icon-drill-expand::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F534";
+}
+
+.icon-drill-show::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F535";
+}
+
+.icon-special-event::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F536";
+}
+
+.icon-one-drive-folder16::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F53B";
+}
+
+.icon-functional-manager-dashboard::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F542";
+}
+
+.icon-bi-dashboard::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F543";
+}
+
+.icon-code-edit::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F544";
+}
+
+.icon-renewal-current::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F545";
+}
+
+.icon-renewal-future::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F546";
+}
+
+.icon-split-object::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F547";
+}
+
+.icon-bulk-upload::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F548";
+}
+
+.icon-download-document::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F549";
+}
+
+.icon-greeting-card::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F54B";
+}
+
+.icon-flower::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F54E";
+}
+
+.icon-waitlist-confirm::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F550";
+}
+
+.icon-waitlist-confirm-mirrored::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F551";
+}
+
+.icon-laptop-secure::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F552";
+}
+
+.icon-drag-object::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F553";
+}
+
+.icon-entry-view::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F554";
+}
+
+.icon-entry-decline::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F555";
+}
+
+.icon-contact-card-settings::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F556";
+}
+
+.icon-contact-card-settings-mirrored::before {
+  font-family: "FabricMDL2Icons-14";
+  content: "\F557";
+}
+
+@font-face {
+  font-family: "FabricMDL2Icons-15";
+  src: url("https://cdn.jsdelivr.net/gh/microsoft/fluentui@master/packages/font-icons-mdl2/fonts/fabric-icons-15-3807251b.woff") format("woff");
+  font-style: normal;
+  font-weight: normal;
+}
+
+.icon-calendar-settings::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F558";
+}
+
+.icon-calendar-settings-mirrored::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F559";
+}
+
+.icon-hard-drive-lock::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F55A";
+}
+
+.icon-hard-drive-unlock::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F55B";
+}
+
+.icon-account-management::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F55C";
+}
+
+.icon-report-warning::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F569";
+}
+
+.icon-transition-pop::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F5B2";
+}
+
+.icon-transition-push::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F5B3";
+}
+
+.icon-transition-effect::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F5B4";
+}
+
+.icon-lookup-entities::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F5B5";
+}
+
+.icon-explore-data::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F5B6";
+}
+
+.icon-add-bookmark::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F5B7";
+}
+
+.icon-search-bookmark::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F5B8";
+}
+
+.icon-drill-through::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F5B9";
+}
+
+.icon-master-database::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F5BA";
+}
+
+.icon-certified-database::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F5BB";
+}
+
+.icon-maximum-value::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F5BC";
+}
+
+.icon-minimum-value::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F5BD";
+}
+
+.icon-visual-studio-ide-logo32::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F5D0";
+}
+
+.icon-paste-as-text::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F5D5";
+}
+
+.icon-paste-as-code::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F5D6";
+}
+
+.icon-browser-tab::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F5D7";
+}
+
+.icon-browser-tab-screenshot::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F5D8";
+}
+
+.icon-desktop-screenshot::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F5D9";
+}
+
+.icon-file-yml::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F5DA";
+}
+
+.icon-clipboard-solid::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F5DC";
+}
+
+.icon-fabric-user-folder::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F5E5";
+}
+
+.icon-fabric-network-folder::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F5E6";
+}
+
+.icon-bullseye-target::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F5F0";
+}
+
+.icon-analytics-view::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F5F1";
+}
+
+.icon-video360-generic::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F609";
+}
+
+.icon-untag::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F60B";
+}
+
+.icon-leave::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F627";
+}
+
+.icon-trending12::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F62D";
+}
+
+.icon-blocked12::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F62E";
+}
+
+.icon-warning12::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F62F";
+}
+
+.icon-checked-out-by-other12::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F630";
+}
+
+.icon-checked-out-by-you12::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F631";
+}
+
+.icon-circle-shape-solid::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F63C";
+}
+
+.icon-square-shape-solid::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F63D";
+}
+
+.icon-triangle-shape-solid::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F63E";
+}
+
+.icon-drop-shape-solid::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F63F";
+}
+
+.icon-rectangle-shape-solid::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F640";
+}
+
+.icon-zoom-to-fit::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F649";
+}
+
+.icon-insert-columns-left::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F64A";
+}
+
+.icon-insert-columns-right::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F64B";
+}
+
+.icon-insert-rows-above::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F64C";
+}
+
+.icon-insert-rows-below::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F64D";
+}
+
+.icon-delete-columns::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F64E";
+}
+
+.icon-delete-rows::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F64F";
+}
+
+.icon-delete-rows-mirrored::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F650";
+}
+
+.icon-delete-table::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F651";
+}
+
+.icon-account-browser::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F652";
+}
+
+.icon-version-control-push::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F664";
+}
+
+.icon-stacked-column-chart2::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F666";
+}
+
+.icon-triple-column-wide::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F66E";
+}
+
+.icon-quad-column::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F66F";
+}
+
+.icon-white-board-app16::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F673";
+}
+
+.icon-white-board-app32::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F674";
+}
+
+.icon-pinned-solid::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F676";
+}
+
+.icon-insert-signature-line::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F677";
+}
+
+.icon-arrange-by-from::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F678";
+}
+
+.icon-phishing::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F679";
+}
+
+.icon-create-mail-rule::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F67A";
+}
+
+.icon-publish-course::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F699";
+}
+
+.icon-dictionary-remove::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F69A";
+}
+
+.icon-user-remove::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F69B";
+}
+
+.icon-user-event::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F69C";
+}
+
+.icon-encryption::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F69D";
+}
+
+.icon-password-field::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F6AA";
+}
+
+.icon-open-in-new-tab::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F6AB";
+}
+
+.icon-hide3::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F6AC";
+}
+
+.icon-verified-brand-solid::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F6AD";
+}
+
+.icon-mark-as-protected::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F6AE";
+}
+
+.icon-authenticator-app::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F6B1";
+}
+
+.icon-web-template::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F6B2";
+}
+
+.icon-defender-tvm::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F6B3";
+}
+
+.icon-medal-solid::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F6B9";
+}
+
+.icon-d365-talent-learn::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F6BB";
+}
+
+.icon-d365-talent-insight::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F6BC";
+}
+
+.icon-d365-talent-hr-core::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F6BD";
+}
+
+.icon-backlog-list::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F6BF";
+}
+
+.icon-button-control::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F6C0";
+}
+
+.icon-table-group::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F6D9";
+}
+
+.icon-mountain-climbing::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F6DB";
+}
+
+.icon-tag-unknown::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F6DF";
+}
+
+.icon-tag-unknown-mirror::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F6E0";
+}
+
+.icon-tag-unknown12::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F6E1";
+}
+
+.icon-tag-unknown12-mirror::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F6E2";
+}
+
+.icon-link12::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F6E3";
+}
+
+.icon-presentation::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F6E4";
+}
+
+.icon-presentation12::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F6E5";
+}
+
+.icon-lock12::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F6E6";
+}
+
+.icon-build-definition::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F6E9";
+}
+
+.icon-release-definition::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F6EA";
+}
+
+.icon-save-template::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F6EC";
+}
+
+.icon-user-gauge::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F6ED";
+}
+
+.icon-blocked-site-solid12::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F70A";
+}
+
+.icon-tag-solid::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F70E";
+}
+
+.icon-office-chat::before {
+  font-family: "FabricMDL2Icons-15";
+  content: "\F70F";
+}
+
+@font-face {
+  font-family: "FabricMDL2Icons-16";
+  src: url("https://cdn.jsdelivr.net/gh/microsoft/fluentui@master/packages/font-icons-mdl2/fonts/fabric-icons-16-9cf93f3b.woff") format("woff");
+  font-style: normal;
+  font-weight: normal;
+}
+
+.icon-office-chat-solid::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F710";
+}
+
+.icon-mail-schedule::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F72E";
+}
+
+.icon-warning-solid::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F736";
+}
+
+.icon-blocked2-solid::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F737";
+}
+
+.icon-skype-circle-arrow::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F747";
+}
+
+.icon-skype-arrow::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F748";
+}
+
+.icon-sync-status::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F751";
+}
+
+.icon-sync-status-solid::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F752";
+}
+
+.icon-project-document::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F759";
+}
+
+.icon-to-do-logo-outline::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F75B";
+}
+
+.icon-visio-online-logo-fill32::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F75F";
+}
+
+.icon-visio-online-logo32::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F760";
+}
+
+.icon-visio-online-logo-cloud32::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F761";
+}
+
+.icon-visio-diagram-sync::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F762";
+}
+
+.icon-event12::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F763";
+}
+
+.icon-event-date-missed12::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F764";
+}
+
+.icon-user-optional::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F767";
+}
+
+.icon-responses-menu::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F768";
+}
+
+.icon-double-down-arrow::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F769";
+}
+
+.icon-distribute-down::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F76A";
+}
+
+.icon-bookmark-report::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F76B";
+}
+
+.icon-filter-settings::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F76C";
+}
+
+.icon-gripper-dots-vertical::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F772";
+}
+
+.icon-mail-attached::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F774";
+}
+
+.icon-add-in::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F775";
+}
+
+.icon-linked-database::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F779";
+}
+
+.icon-table-link::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F77A";
+}
+
+.icon-promoted-database::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F77D";
+}
+
+.icon-bar-chart-vertical-filter::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F77E";
+}
+
+.icon-bar-chart-vertical-filter-solid::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F77F";
+}
+
+.icon-mic-off2::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F781";
+}
+
+.icon-microsoft-translator-logo::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F782";
+}
+
+.icon-show-time-as::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F787";
+}
+
+.icon-file-request::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F789";
+}
+
+.icon-work-item-alert::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F78F";
+}
+
+.icon-power-bi-logo16::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F790";
+}
+
+.icon-power-bi-logo-backplate16::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F791";
+}
+
+.icon-bulleted-list-text::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F792";
+}
+
+.icon-bulleted-list-bullet::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F793";
+}
+
+.icon-bulleted-list-text-mirrored::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F794";
+}
+
+.icon-bulleted-list-bullet-mirrored::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F795";
+}
+
+.icon-numbered-list-text::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F796";
+}
+
+.icon-numbered-list-number::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F797";
+}
+
+.icon-numbered-list-text-mirrored::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F798";
+}
+
+.icon-numbered-list-number-mirrored::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F799";
+}
+
+.icon-remove-link-chain::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F79A";
+}
+
+.icon-remove-link-x::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F79B";
+}
+
+.icon-fabric-text-highlight::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F79C";
+}
+
+.icon-clear-formatting-a::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F79D";
+}
+
+.icon-clear-formatting-eraser::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F79E";
+}
+
+.icon-photo2-fill::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F79F";
+}
+
+.icon-increase-indent-text::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F7A0";
+}
+
+.icon-increase-indent-arrow::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F7A1";
+}
+
+.icon-decrease-indent-text::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F7A2";
+}
+
+.icon-decrease-indent-arrow::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F7A3";
+}
+
+.icon-increase-indent-text-mirrored::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F7A4";
+}
+
+.icon-increase-indent-arrow-mirrored::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F7A5";
+}
+
+.icon-decrease-indent-text-mirrored::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F7A6";
+}
+
+.icon-decrease-indent-arrow-mirrored::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F7A7";
+}
+
+.icon-check-list-text::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F7A8";
+}
+
+.icon-check-list-check::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F7A9";
+}
+
+.icon-check-list-text-mirrored::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F7AA";
+}
+
+.icon-check-list-check-mirrored::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F7AB";
+}
+
+.icon-number-symbol::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F7AC";
+}
+
+.icon-coupon::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F7BC";
+}
+
+.icon-verified-brand::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F7BD";
+}
+
+.icon-release-gate::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F7BE";
+}
+
+.icon-release-gate-check::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F7BF";
+}
+
+.icon-release-gate-error::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F7C0";
+}
+
+.icon-m365-invoicing-logo::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F7C1";
+}
+
+.icon-remove-from-shopping-list::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F7D5";
+}
+
+.icon-shield-alert::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F7D7";
+}
+
+.icon-fabric-text-highlight-composite::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F7DA";
+}
+
+.icon-dataflows::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F7DD";
+}
+
+.icon-generic-scan-filled::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F7DE";
+}
+
+.icon-diagnostic-data-bar-tooltip::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F7DF";
+}
+
+.icon-save-to-mobile::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F7E0";
+}
+
+.icon-orientation2::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F7E1";
+}
+
+.icon-screen-cast::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F7E2";
+}
+
+.icon-show-grid::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F7E3";
+}
+
+.icon-snap-to-grid::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F7E4";
+}
+
+.icon-contact-list::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F7E5";
+}
+
+.icon-new-mail::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F7EA";
+}
+
+.icon-eye-shadow::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F7EB";
+}
+
+.icon-fabric-folder-confirm::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F7FF";
+}
+
+.icon-information-barriers::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F803";
+}
+
+.icon-comment-active::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F804";
+}
+
+.icon-column-vertical-section-edit::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F806";
+}
+
+.icon-waving-hand::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F807";
+}
+
+.icon-shake-device::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F80A";
+}
+
+.icon-smart-glass-remote::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F80B";
+}
+
+.icon-rotate90-clockwise::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F80D";
+}
+
+.icon-rotate90-counter-clockwise::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F80E";
+}
+
+.icon-campaign-template::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F811";
+}
+
+.icon-chart-template::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F812";
+}
+
+.icon-page-list-filter::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F813";
+}
+
+.icon-secondary-nav::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F814";
+}
+
+.icon-column-vertical-section::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F81E";
+}
+
+.icon-skype-circle-slash::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F825";
+}
+
+.icon-skype-slash::before {
+  font-family: "FabricMDL2Icons-16";
+  content: "\F826";
+}
+
+@font-face {
+  font-family: "FabricMDL2Icons-17";
+  src: url("https://cdn.jsdelivr.net/gh/microsoft/fluentui@master/packages/font-icons-mdl2/fonts/fabric-icons-17-0c4ed701.woff") format("woff");
+  font-style: normal;
+  font-weight: normal;
+}
+
+.icon-customize-toolbar::before {
+  font-family: "FabricMDL2Icons-17";
+  content: "\F828";
+}
+
+.icon-duplicate-row::before {
+  font-family: "FabricMDL2Icons-17";
+  content: "\F82A";
+}
+
+.icon-remove-from-trash::before {
+  font-family: "FabricMDL2Icons-17";
+  content: "\F82B";
+}
+
+.icon-mail-options::before {
+  font-family: "FabricMDL2Icons-17";
+  content: "\F82C";
+}
+
+.icon-childof::before {
+  font-family: "FabricMDL2Icons-17";
+  content: "\F82D";
+}
+
+.icon-footer::before {
+  font-family: "FabricMDL2Icons-17";
+  content: "\F82E";
+}
+
+.icon-header::before {
+  font-family: "FabricMDL2Icons-17";
+  content: "\F82F";
+}
+
+.icon-bar-chart-vertical-fill::before {
+  font-family: "FabricMDL2Icons-17";
+  content: "\F830";
+}
+
+.icon-stacked-column-chart2-fill::before {
+  font-family: "FabricMDL2Icons-17";
+  content: "\F831";
+}
+
+.icon-plain-text::before {
+  font-family: "FabricMDL2Icons-17";
+  content: "\F834";
+}
+
+.icon-accessibilty-checker::before {
+  font-family: "FabricMDL2Icons-17";
+  content: "\F835";
+}
+
+.icon-database-sync::before {
+  font-family: "FabricMDL2Icons-17";
+  content: "\F842";
+}
+
+.icon-reservation-orders::before {
+  font-family: "FabricMDL2Icons-17";
+  content: "\F845";
+}
+
+.icon-tab-one-column::before {
+  font-family: "FabricMDL2Icons-17";
+  content: "\F849";
+}
+
+.icon-tab-two-column::before {
+  font-family: "FabricMDL2Icons-17";
+  content: "\F84A";
+}
+
+.icon-tab-three-column::before {
+  font-family: "FabricMDL2Icons-17";
+  content: "\F84B";
+}
+
+.icon-bulleted-tree-list::before {
+  font-family: "FabricMDL2Icons-17";
+  content: "\F84C";
+}
+
+.icon-microsoft-translator-logo-green::before {
+  font-family: "FabricMDL2Icons-17";
+  content: "\F852";
+}
+
+.icon-microsoft-translator-logo-blue::before {
+  font-family: "FabricMDL2Icons-17";
+  content: "\F853";
+}
+
+.icon-internal-investigation::before {
+  font-family: "FabricMDL2Icons-17";
+  content: "\F854";
+}
+
+.icon-add-reaction::before {
+  font-family: "FabricMDL2Icons-17";
+  content: "\F85D";
+}
+
+.icon-contact-heart::before {
+  font-family: "FabricMDL2Icons-17";
+  content: "\F862";
+}
+
+.icon-visually-impaired::before {
+  font-family: "FabricMDL2Icons-17";
+  content: "\F866";
+}
+
+.icon-event-to-do-logo::before {
+  font-family: "FabricMDL2Icons-17";
+  content: "\F869";
+}
+
+.icon-variable2::before {
+  font-family: "FabricMDL2Icons-17";
+  content: "\F86D";
+}
+
+.icon-modeling-view::before {
+  font-family: "FabricMDL2Icons-17";
+  content: "\F871";
+}
+
+.icon-disconnect-virtual-machine::before {
+  font-family: "FabricMDL2Icons-17";
+  content: "\F873";
+}
+
+.icon-report-lock::before {
+  font-family: "FabricMDL2Icons-17";
+  content: "\F875";
+}
+
+.icon-uneditable2::before {
+  font-family: "FabricMDL2Icons-17";
+  content: "\F876";
+}
+
+.icon-uneditable2-mirrored::before {
+  font-family: "FabricMDL2Icons-17";
+  content: "\F877";
+}
+
+.icon-bar-chart-vertical-edit::before {
+  font-family: "FabricMDL2Icons-17";
+  content: "\F89D";
+}
+
+.icon-global-nav-button-active::before {
+  font-family: "FabricMDL2Icons-17";
+  content: "\F89F";
+}
+
+.icon-poll-results::before {
+  font-family: "FabricMDL2Icons-17";
+  content: "\F8A0";
+}
+
+.icon-rerun::before {
+  font-family: "FabricMDL2Icons-17";
+  content: "\F8A1";
+}
+
+.icon-qand-a::before {
+  font-family: "FabricMDL2Icons-17";
+  content: "\F8A2";
+}
+
+.icon-qand-a-mirror::before {
+  font-family: "FabricMDL2Icons-17";
+  content: "\F8A3";
+}
+
+.icon-book-answers::before {
+  font-family: "FabricMDL2Icons-17";
+  content: "\F8A4";
+}
+
+.icon-alert-settings::before {
+  font-family: "FabricMDL2Icons-17";
+  content: "\F8B6";
+}
+
+.icon-trim-start::before {
+  font-family: "FabricMDL2Icons-17";
+  content: "\F8BB";
+}
+
+.icon-trim-end::before {
+  font-family: "FabricMDL2Icons-17";
+  content: "\F8BC";
+}
+
+.icon-table-computed::before {
+  font-family: "FabricMDL2Icons-17";
+  content: "\F8F5";
+}
+
+.icon-decrease-indent-legacy::before {
+  font-family: "FabricMDL2Icons-17";
+  content: "\E290";
+}
+
+.icon-increase-indent-legacy::before {
+  font-family: "FabricMDL2Icons-17";
+  content: "\E291";
+}
+
+.icon-size-legacy::before {
+  font-family: "FabricMDL2Icons-17";
+  content: "\E2B2";
+}
