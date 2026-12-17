@@ -15,6 +15,132 @@
   font-weight: normal;
 }
 
+@font-face {
+  font-family: "FabricMDL2Icons-0";
+  src: url("https://cdn.jsdelivr.net/gh/microsoft/fluentui@master/packages/font-icons-mdl2/fonts/fabric-icons-0-467ee27f.woff") format("woff");
+  font-style: normal;
+  font-weight: normal;
+}
+
+@font-face {
+  font-family: "FabricMDL2Icons-1";
+  src: url("https://cdn.jsdelivr.net/gh/microsoft/fluentui@master/packages/font-icons-mdl2/fonts/fabric-icons-1-4d521695.woff") format("woff");
+  font-style: normal;
+  font-weight: normal;
+}
+
+@font-face {
+  font-family: "FabricMDL2Icons-2";
+  src: url("https://cdn.jsdelivr.net/gh/microsoft/fluentui@master/packages/font-icons-mdl2/fonts/fabric-icons-2-63c99abf.woff") format("woff");
+  font-style: normal;
+  font-weight: normal;
+}
+
+@font-face {
+  font-family: "FabricMDL2Icons-3";
+  src: url("https://cdn.jsdelivr.net/gh/microsoft/fluentui@master/packages/font-icons-mdl2/fonts/fabric-icons-3-089e217a.woff") format("woff");
+  font-style: normal;
+  font-weight: normal;
+}
+
+@font-face {
+  font-family: "FabricMDL2Icons-4";
+  src: url("https://cdn.jsdelivr.net/gh/microsoft/fluentui@master/packages/font-icons-mdl2/fonts/fabric-icons-4-a656cc0a.woff") format("woff");
+  font-style: normal;
+  font-weight: normal;
+}
+
+@font-face {
+  font-family: "FabricMDL2Icons-5";
+  src: url("https://cdn.jsdelivr.net/gh/microsoft/fluentui@master/packages/font-icons-mdl2/fonts/fabric-icons-5-f95ba260.woff") format("woff");
+  font-style: normal;
+  font-weight: normal;
+}
+
+@font-face {
+  font-family: "FabricMDL2Icons-6";
+  src: url("https://cdn.jsdelivr.net/gh/microsoft/fluentui@master/packages/font-icons-mdl2/fonts/fabric-icons-6-ef6fd590.woff") format("woff");
+  font-style: normal;
+  font-weight: normal;
+}
+
+@font-face {
+  font-family: "FabricMDL2Icons-7";
+  src: url("https://cdn.jsdelivr.net/gh/microsoft/fluentui@master/packages/font-icons-mdl2/fonts/fabric-icons-7-2b97bb99.woff") format("woff");
+  font-style: normal;
+  font-weight: normal;
+}
+
+@font-face {
+  font-family: "FabricMDL2Icons-8";
+  src: url("https://cdn.jsdelivr.net/gh/microsoft/fluentui@master/packages/font-icons-mdl2/fonts/fabric-icons-8-6fdf1528.woff") format("woff");
+  font-style: normal;
+  font-weight: normal;
+}
+
+@font-face {
+  font-family: "FabricMDL2Icons-9";
+  src: url("https://cdn.jsdelivr.net/gh/microsoft/fluentui@master/packages/font-icons-mdl2/fonts/fabric-icons-9-c6162b42.woff") format("woff");
+  font-style: normal;
+  font-weight: normal;
+}
+
+@font-face {
+  font-family: "FabricMDL2Icons-10";
+  src: url("https://cdn.jsdelivr.net/gh/microsoft/fluentui@master/packages/font-icons-mdl2/fonts/fabric-icons-10-c4ded8e4.woff") format("woff");
+  font-style: normal;
+  font-weight: normal;
+}
+
+@font-face {
+  font-family: "FabricMDL2Icons-11";
+  src: url("https://cdn.jsdelivr.net/gh/microsoft/fluentui@master/packages/font-icons-mdl2/fonts/fabric-icons-11-2a8393d6.woff") format("woff");
+  font-style: normal;
+  font-weight: normal;
+}
+
+@font-face {
+  font-family: "FabricMDL2Icons-12";
+  src: url("https://cdn.jsdelivr.net/gh/microsoft/fluentui@master/packages/font-icons-mdl2/fonts/fabric-icons-12-7e945a1e.woff") format("woff");
+  font-style: normal;
+  font-weight: normal;
+}
+
+@font-face {
+  font-family: "FabricMDL2Icons-13";
+  src: url("https://cdn.jsdelivr.net/gh/microsoft/fluentui@master/packages/font-icons-mdl2/fonts/fabric-icons-13-c3989a02.woff") format("woff");
+  font-style: normal;
+  font-weight: normal;
+}
+
+@font-face {
+  font-family: "FabricMDL2Icons-14";
+  src: url("https://cdn.jsdelivr.net/gh/microsoft/fluentui@master/packages/font-icons-mdl2/fonts/fabric-icons-14-5cf58db8.woff") format("woff");
+  font-style: normal;
+  font-weight: normal;
+}
+
+@font-face {
+  font-family: "FabricMDL2Icons-15";
+  src: url("https://cdn.jsdelivr.net/gh/microsoft/fluentui@master/packages/font-icons-mdl2/fonts/fabric-icons-15-3807251b.woff") format("woff");
+  font-style: normal;
+  font-weight: normal;
+}
+
+@font-face {
+  font-family: "FabricMDL2Icons-16";
+  src: url("https://cdn.jsdelivr.net/gh/microsoft/fluentui@master/packages/font-icons-mdl2/fonts/fabric-icons-16-9cf93f3b.woff") format("woff");
+  font-style: normal;
+  font-weight: normal;
+}
+
+@font-face {
+  font-family: "FabricMDL2Icons-17";
+  src: url("https://cdn.jsdelivr.net/gh/microsoft/fluentui@master/packages/font-icons-mdl2/fonts/fabric-icons-17-0c4ed701.woff") format("woff");
+  font-style: normal;
+  font-weight: normal;
+}
+
 .icon-global-nav-button::before {
   font-family: "FabricMDL2Icons";
   content: "\E700";
@@ -300,12 +426,7 @@
   content: "\F2BC";
 }
 
-@font-face {
-  font-family: "FabricMDL2Icons-0";
-  src: url("https://cdn.jsdelivr.net/gh/microsoft/fluentui@master/packages/font-icons-mdl2/fonts/fabric-icons-0-467ee27f.woff") format("woff");
-  font-style: normal;
-  font-weight: normal;
-}
+/* 0 */
 
 .icon-page-link::before {
   font-family: "FabricMDL2Icons-0";
@@ -807,12 +928,7 @@
   content: "\E77E";
 }
 
-@font-face {
-  font-family: "FabricMDL2Icons-1";
-  src: url("https://cdn.jsdelivr.net/gh/microsoft/fluentui@master/packages/font-icons-mdl2/fonts/fabric-icons-1-4d521695.woff") format("woff");
-  font-style: normal;
-  font-weight: normal;
-}
+/* 1 */
 
 .icon-paste::before {
   font-family: "FabricMDL2Icons-1";
@@ -1314,12 +1430,7 @@
   content: "\E8B5";
 }
 
-@font-face {
-  font-family: "FabricMDL2Icons-2";
-  src: url("https://cdn.jsdelivr.net/gh/microsoft/fluentui@master/packages/font-icons-mdl2/fonts/fabric-icons-2-63c99abf.woff") format("woff");
-  font-style: normal;
-  font-weight: normal;
-}
+/* 2 */
 
 .icon-picture::before {
   font-family: "FabricMDL2Icons-2";
@@ -1821,12 +1932,7 @@
   content: "\E96D";
 }
 
-@font-face {
-  font-family: "FabricMDL2Icons-3";
-  src: url("https://cdn.jsdelivr.net/gh/microsoft/fluentui@master/packages/font-icons-mdl2/fonts/fabric-icons-3-089e217a.woff") format("woff");
-  font-style: normal;
-  font-weight: normal;
-}
+/* 3 */
 
 .icon-chevron-down-small::before {
   font-family: "FabricMDL2Icons-3";
@@ -2328,12 +2434,7 @@
   content: "\EA4F";
 }
 
-@font-face {
-  font-family: "FabricMDL2Icons-4";
-  src: url("https://cdn.jsdelivr.net/gh/microsoft/fluentui@master/packages/font-icons-mdl2/fonts/fabric-icons-4-a656cc0a.woff") format("woff");
-  font-style: normal;
-  font-weight: normal;
-}
+/* 4 */
 
 .icon-help-mirrored::before {
   font-family: "FabricMDL2Icons-4";
@@ -2835,12 +2936,7 @@
   content: "\EB90";
 }
 
-@font-face {
-  font-family: "FabricMDL2Icons-5";
-  src: url("https://cdn.jsdelivr.net/gh/microsoft/fluentui@master/packages/font-icons-mdl2/fonts/fabric-icons-5-f95ba260.woff") format("woff");
-  font-style: normal;
-  font-weight: normal;
-}
+/* 5 */
 
 .icon-certificate::before {
   font-family: "FabricMDL2Icons-5";
@@ -3342,12 +3438,7 @@
   content: "\ED28";
 }
 
-@font-face {
-  font-family: "FabricMDL2Icons-6";
-  src: url("https://cdn.jsdelivr.net/gh/microsoft/fluentui@master/packages/font-icons-mdl2/fonts/fabric-icons-6-ef6fd590.woff") format("woff");
-  font-style: normal;
-  font-weight: normal;
-}
+/* 6 */
 
 .icon-sway-logo-inverse::before {
   font-family: "FabricMDL2Icons-6";
@@ -3849,12 +3940,7 @@
   content: "\EDE2";
 }
 
-@font-face {
-  font-family: "FabricMDL2Icons-7";
-  src: url("https://cdn.jsdelivr.net/gh/microsoft/fluentui@master/packages/font-icons-mdl2/fonts/fabric-icons-7-2b97bb99.woff") format("woff");
-  font-style: normal;
-  font-weight: normal;
-}
+/* 7 */
 
 .icon-single-bookmark::before {
   font-family: "FabricMDL2Icons-7";
@@ -4356,12 +4442,7 @@
   content: "\EF65";
 }
 
-@font-face {
-  font-family: "FabricMDL2Icons-8";
-  src: url("https://cdn.jsdelivr.net/gh/microsoft/fluentui@master/packages/font-icons-mdl2/fonts/fabric-icons-8-6fdf1528.woff") format("woff");
-  font-style: normal;
-  font-weight: normal;
-}
+/* 8 */
 
 .icon-collapse-menu::before {
   font-family: "FabricMDL2Icons-8";
@@ -4863,12 +4944,7 @@
   content: "\F0C8";
 }
 
-@font-face {
-  font-family: "FabricMDL2Icons-9";
-  src: url("https://cdn.jsdelivr.net/gh/microsoft/fluentui@master/packages/font-icons-mdl2/fonts/fabric-icons-9-c6162b42.woff") format("woff");
-  font-style: normal;
-  font-weight: normal;
-}
+/* 9 */
 
 .icon-add-favorite-fill::before {
   font-family: "FabricMDL2Icons-9";
@@ -5370,12 +5446,7 @@
   content: "\F247";
 }
 
-@font-face {
-  font-family: "FabricMDL2Icons-10";
-  src: url("https://cdn.jsdelivr.net/gh/microsoft/fluentui@master/packages/font-icons-mdl2/fonts/fabric-icons-10-c4ded8e4.woff") format("woff");
-  font-style: normal;
-  font-weight: normal;
-}
+/* 10 */
 
 .icon-view-list-group::before {
   font-family: "FabricMDL2Icons-10";
@@ -5877,12 +5948,7 @@
   content: "\F2D3";
 }
 
-@font-face {
-  font-family: "FabricMDL2Icons-11";
-  src: url("https://cdn.jsdelivr.net/gh/microsoft/fluentui@master/packages/font-icons-mdl2/fonts/fabric-icons-11-2a8393d6.woff") format("woff");
-  font-style: normal;
-  font-weight: normal;
-}
+/* 11 */
 
 .icon-box-addition-solid::before {
   font-family: "FabricMDL2Icons-11";
@@ -6384,12 +6450,7 @@
   content: "\F345";
 }
 
-@font-face {
-  font-family: "FabricMDL2Icons-12";
-  src: url("https://cdn.jsdelivr.net/gh/microsoft/fluentui@master/packages/font-icons-mdl2/fonts/fabric-icons-12-7e945a1e.woff") format("woff");
-  font-style: normal;
-  font-weight: normal;
-}
+/* 12 */
 
 .icon-financial-solid::before {
   font-family: "FabricMDL2Icons-12";
@@ -6891,12 +6952,7 @@
   content: "\F405";
 }
 
-@font-face {
-  font-family: "FabricMDL2Icons-13";
-  src: url("https://cdn.jsdelivr.net/gh/microsoft/fluentui@master/packages/font-icons-mdl2/fonts/fabric-icons-13-c3989a02.woff") format("woff");
-  font-style: normal;
-  font-weight: normal;
-}
+/* 13 */
 
 .icon-rectangular-clipping::before {
   font-family: "FabricMDL2Icons-13";
@@ -7398,12 +7454,7 @@
   content: "\F4BC";
 }
 
-@font-face {
-  font-family: "FabricMDL2Icons-14";
-  src: url("https://cdn.jsdelivr.net/gh/microsoft/fluentui@master/packages/font-icons-mdl2/fonts/fabric-icons-14-5cf58db8.woff") format("woff");
-  font-style: normal;
-  font-weight: normal;
-}
+/* 14 */
 
 .icon-snooze::before {
   font-family: "FabricMDL2Icons-14";
@@ -7905,12 +7956,7 @@
   content: "\F557";
 }
 
-@font-face {
-  font-family: "FabricMDL2Icons-15";
-  src: url("https://cdn.jsdelivr.net/gh/microsoft/fluentui@master/packages/font-icons-mdl2/fonts/fabric-icons-15-3807251b.woff") format("woff");
-  font-style: normal;
-  font-weight: normal;
-}
+/* 15 */
 
 .icon-calendar-settings::before {
   font-family: "FabricMDL2Icons-15";
@@ -8412,12 +8458,7 @@
   content: "\F70F";
 }
 
-@font-face {
-  font-family: "FabricMDL2Icons-16";
-  src: url("https://cdn.jsdelivr.net/gh/microsoft/fluentui@master/packages/font-icons-mdl2/fonts/fabric-icons-16-9cf93f3b.woff") format("woff");
-  font-style: normal;
-  font-weight: normal;
-}
+/* 16 */
 
 .icon-office-chat-solid::before {
   font-family: "FabricMDL2Icons-16";
@@ -8919,12 +8960,7 @@
   content: "\F826";
 }
 
-@font-face {
-  font-family: "FabricMDL2Icons-17";
-  src: url("https://cdn.jsdelivr.net/gh/microsoft/fluentui@master/packages/font-icons-mdl2/fonts/fabric-icons-17-0c4ed701.woff") format("woff");
-  font-style: normal;
-  font-weight: normal;
-}
+/* 17 */
 
 .icon-customize-toolbar::before {
   font-family: "FabricMDL2Icons-17";
