@@ -153,3 +153,39 @@
 .mg-tb-40 { margin-top: 40px !important ; margin-bottom: 40px !important ; }
 .mg-tb-45 { margin-top: 45px !important ; margin-bottom: 45px !important ; }
 .mg-tb-50 { margin-top: 50px !important ; margin-bottom: 50px !important ; }
+
+.right {
+  display: flex;
+  justify-content: flex-end;
+}
+.flex {
+  display: flex;
+}
+.max {
+  width: 100%;
+}
+.center {
+  justify-content: center;
+}
+.space {
+  display: flex;
+  justify-content: space-between;
+}
+
+right {
+  display: flex;
+  justify-content: flex-end;
+}
+flex {
+  display: flex;
+}
+max {
+  width: 100%;
+}
+center {
+  justify-content: center;
+}
+space {
+  display: flex;
+  justify-content: space-between;
+}
